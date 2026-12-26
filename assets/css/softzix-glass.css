@@ -61,7 +61,7 @@ body.sz-min h1, body.sz-min h2{font-weight:800}
 
 /* ---------- Floating glass navbar ---------- */
 header.main-header, header.header-pr{
-  position:sticky;top:0;z-index:900;
+  position:sticky;top:0;z-index:9999;
   height:auto!important;
   padding:14px 0 6px;
   background:transparent!important;
@@ -71,9 +71,16 @@ header.main-header, header.header-pr{
 header .container-fluid.m-pad{max-width:1280px;padding:0 24px;height:auto}
 header .menu-header{
   height:66px;padding:0 10px 0 22px;border-radius:20px;
-  background:rgba(255,255,255,.72);
+  /* v3: frosted glass moved to ::before so the bar itself never becomes a Safari backdrop-filter layer */
+  position:relative;
+  background:transparent!important;border:0!important;box-shadow:none!important;
+  backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+}
+header .menu-header::before{
+  content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;pointer-events:none;
+  background:rgba(255,255,255,.78);
   backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);
-  border:1px solid rgba(255,255,255,.85);
+  border:1px solid rgba(255,255,255,.88);
   box-shadow:0 1px 0 rgba(255,255,255,.9) inset, 0 0 0 1px rgba(15,23,42,.05), 0 18px 40px -22px rgba(15,23,80,.30);
 }
 .dsk-logo img{height:36px}
@@ -881,3 +888,54 @@ body.sz-career .popup-modals .fieldsets.mt20{text-align:center}
 body.sz-career .bread-inner{align-items:center!important}
 body.sz-career .breadcrumb-area .bread-title{width:100%;text-align:center}
 body.sz-career .career-card-div .data-reqs p.career-pill{background:#fff!important;border:1px solid rgba(0,0,254,.14)!important;box-shadow:0 6px 16px -12px rgba(15,23,80,.40)}
+
+
+/* ==========================================================================
+   DROPDOWN FIX v3 (Safari/WebKit backdrop-filter ancestor + GPU bleed) — 26 Dec 2026
+   ========================================================================== */
+header.main-header, header.header-pr{
+  position:sticky;top:0;z-index:9999!important;
+  isolation:isolate;transform:translateZ(0);
+}
+header .menu-header{
+  position:relative;
+  background:transparent!important;border:0!important;box-shadow:none!important;
+  backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+}
+header .menu-header::before{
+  content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;pointer-events:none;
+  background:rgba(255,255,255,.78);
+  backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);
+  border:1px solid rgba(255,255,255,.88);
+  box-shadow:0 1px 0 rgba(255,255,255,.9) inset, 0 0 0 1px rgba(15,23,42,.05), 0 18px 40px -22px rgba(15,23,80,.30);
+}
+/* trap every GPU-accelerated hero element (floating .glass-pill etc.) below the header */
+main, section.hero-card-web{position:relative;z-index:1!important;isolation:isolate;}
+
+/* dropdowns: 100% solid opaque white, no blur, so nothing can ghost through */
+header li.sbmenu > .nx-dropdown{
+  background:#ffffff!important;
+  backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+  z-index:10000!important;transform:translateZ(0);
+  border:1px solid rgba(15,23,42,.09)!important;
+  box-shadow:0 24px 56px -12px rgba(13,18,51,.20), 0 4px 16px -4px rgba(13,18,51,.08), 0 0 0 1px rgba(15,23,42,.02)!important;
+}
+/* fully opaque only while open, so closed dropdowns stay hidden */
+header li.sbmenu:hover > .nx-dropdown, header li.sbmenu:focus-within > .nx-dropdown{opacity:1!important}
+
+/* Single-column Company dropdown: compact + right-aligned, with or without inline style */
+@media (min-width:992px){
+  header li.sbmenu.rpdropdown > .nx-dropdown.menu-dorpdown:not([style*="width"]){
+    width:250px!important;min-width:240px!important;max-width:270px!important;
+    left:auto!important;right:0!important;
+  }
+}
+
+/* drawers / modals stay above the header */
+.m-backdrop{z-index:10004!important}
+nav#main-nav{z-index:10005!important}
+.softzixofcanvas{z-index:10006!important}
+.sz-backdrop{z-index:10005!important}
+.side-panel{z-index:10006!important}
+.estimate-overlay{z-index:10007!important}
+.estimate-modal{z-index:10008!important}
