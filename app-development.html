@@ -37,10 +37,10 @@ Mobile app design and development " />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/softzix-modern.css">
-<link rel="stylesheet" href="assets/css/softzix-glass.css?v=5">
+<link rel="stylesheet" href="assets/css/softzix-glass.css?v=6">
 </head>
 
-<body class="sz-min">
+<body class="sz-min sz-app-dev">
    <!-- top progress bar start-->
    <div id="progress-bar"></div>
    <!-- top progress bar end -->
@@ -729,6 +729,8 @@ Mobile app design and development " />
    <!--end sidebar -->
    <!--Breadcrumb Area-->
    <section class="breadcrumb-area banner-5">
+   <div class="container ad-hero-shell">
+   <div class="ad-hero-panel">
       <div class="text-block">
          <div class="container">
             <div class="row">
@@ -805,10 +807,20 @@ hosting solutions for better performance. After launch, our <a href="digital-mar
 more users and grow faster, while our <a href="company-registration.html">technology consulting</a> ensures you make the right decisions at 
 every step. 
                 </p>
+            <div class="mt30">
+                <a href="contact.html" class="btn-main bg-btn2 lnk">
+                    Request A Quote <i class="fas fa-chevron-right fa-icon"></i>
+                    <span class="circle"></span>
+                </a>
+                <a href="#app-services" class="btn-main ad-btn-glass lnk">Explore Our Services <i class="fas fa-arrow-down fa-icon"></i></a>
+            </div>
             </div>
         </div>
 
-        <div class="col-lg-5">
+        <div class="col-lg-5 ad-hero-visual">
+            <div class="ad-hero-frame">
+                <img src="images/app-dev-hero-glass.png" alt="Mobile app development at Softzix: 3D glassmorphism illustration of frosted-glass smartphone app screens with iOS, Android, code and API tiles" class="img-fluid ad-hero-art" width="1152" height="864" fetchpriority="high" decoding="async" />
+            </div>
             <ul class="app-points" style="line-height: 2.0; list-style: none; padding-left: 0;">
                 <li><i class="fas fa-check-circle"></i> Android & iOS App Development</li>
                 <li><i class="fas fa-check-circle"></i> Secure & Scalable Architecture</li>
@@ -816,16 +828,12 @@ every step.
                 <li><i class="fas fa-check-circle"></i> Post-launch Support & Maintenance</li>
             </ul>
             
-            <div class="mt30">
-                <a href="contact.html" class="btn-main bg-btn2 lnk">
-                    Request A Quote <i class="fas fa-chevron-right fa-icon"></i>
-                    <span class="circle"></span>
-                </a>
-            </div>
         </div>
 
     </div>
 </div>
+   </div>
+   </div>
    </section>
 
    <!--End About-->
@@ -848,7 +856,7 @@ every step.
 
    <!--End Tech-->
    <!--Start Service-->
-<section class="services-3cards service-block bg-gradient6 pad-tb">
+<section class="services-3cards service-block bg-gradient6 pad-tb" id="app-services">
   <div class="container">
     <div class="section-header text-center">
       <span class="section-tag">Our Services</span>
@@ -858,38 +866,38 @@ every step.
 
     <div class="services-grid">
       <div class="service-card">
-        <div class="icon-bg gradient1"><img src="images/icons/logo-and-branding.svg" alt="iOS"></div>
+        <div class="icon-bg gradient1"><span class="ad-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="6.25" y="2.5" width="11.5" height="19" rx="3"/><path d="M10.5 5.2h3"/><path d="M10.6 18.6h2.8"/><path d="M9.3 13.6l1.9-4.2 1.9 4.2"/><path d="M9.9 12.4h2.6"/></svg></span></div>
         <h4>Native iOS App Development</h4>
        <p>We build high-performance iOS apps that delight users and stand out in the App Store. With years of experience, we have delivered over 100 successful apps worldwide.</p>
 
       </div>
 
       <div class="service-card">
-        <div class="icon-bg gradient2"><img src="images/icons/service2.svg" alt="Android"></div>
+        <div class="icon-bg gradient2"><span class="ad-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5.5 11.2a6.5 6.5 0 0 1 13 0V17a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1z"/><path d="M8 6.2 6.6 4"/><path d="M16 6.2 17.4 4"/><circle cx="9.4" cy="9.6" r=".6" fill="currentColor"/><circle cx="14.6" cy="9.6" r=".6" fill="currentColor"/><path d="M3.2 11.8v4.4"/><path d="M20.8 11.8v4.4"/><path d="M8.6 18v2.6"/><path d="M15.4 18v2.6"/></svg></span></div>
         <h4>Android App Development</h4>
        <p>Softzix delivers custom Android app solutions designed to engage users & drive business growth, ensuring top performance and reliability across all devices.</p>
 </div>
 
       <div class="service-card">
-        <div class="icon-bg gradient3"><img src="images/icons/service3.svg" alt="Cross-Platform"></div>
+        <div class="icon-bg gradient3"><span class="ad-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="2.5" y="4" width="8" height="14" rx="2"/><rect x="13.5" y="6" width="8" height="14" rx="2"/><path d="M5.6 15.4h1.8"/><path d="M16.6 17.4h1.8"/><path d="M9 9.5h6"/><path d="m13.4 7.9 1.6 1.6-1.6 1.6"/><path d="M15 13h-6"/><path d="m10.6 11.4-1.6 1.6 1.6 1.6"/></svg></span></div>
         <h4>Cross-Platform Apps</h4>
         <p>At Softzix, we develop cross-platform apps that run seamlessly on both iOS and Android, delivering a consistent and high-quality user experience.</p>
 </div>
 
       <div class="service-card">
-        <div class="icon-bg gradient4"><img src="images/icons/service4.svg" alt="UI/UX"></div>
+        <div class="icon-bg gradient4"><span class="ad-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.8-.8 1.8-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.1 0-.9.7-1.7 1.7-1.7H16a5 5 0 0 0 5-5c0-4-4-7.3-9-7.3z"/><circle cx="7.6" cy="10.4" r="1"/><circle cx="10.6" cy="6.9" r="1"/><circle cx="15" cy="7.4" r="1"/><circle cx="17.6" cy="10.8" r="1"/></svg></span></div>
        <h4>UI/UX Design for Mobile Apps</h4> 
        <p>With our UI/UX design expertise, we work to deliver mobile apps that not only look great but also provide a seamless & enjoyable experience for your users. </p>
       </div>
 
       <div class="service-card">
-        <div class="icon-bg gradient5"><img src="images/icons/service5.svg" alt="Testing"></div>
+        <div class="icon-bg gradient5"><span class="ad-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 2.8 4.5 5.6v5.6c0 4.6 3.1 8.6 7.5 10 4.4-1.4 7.5-5.4 7.5-10V5.6z"/><path d="m8.8 12 2.2 2.2 4.3-4.4"/></svg></span></div>
         <h4>Testing & Quality Assurance</h4> 
         <p>Our app testing & quality assurance processes are designed to identify & resolve issues before your app is launched, ensuring reliability, functionality & user satisfaction.</p>
       </div>
 
       <div class="service-card">
-        <div class="icon-bg gradient6"><img src="images/icons/service6.svg" alt="Maintenance"></div>
+        <div class="icon-bg gradient6"><span class="ad-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></span></div>
        <h4>App Maintenance and Support</h4> 
        <p>We provide reliable app maintenance and support to keep your app secure, updated, and running smoothly, so you can focus on growing your business.</p>
       </div>
@@ -905,32 +913,32 @@ every step.
     <h2 class="section-title">How We Build Your App</h2>
     <div class="steps-flow">
       
-      <div class="step-node">
-        <div class="icon-circle">💡</div>
+      <div class="step-node" data-step="01">
+        <div class="icon-circle" data-step="01">💡</div>
         <h3>Concept & Strategy</h3>
         <p>Defining app goals, user personas, and a detailed project roadmap.</p>
       </div>
 
       <div class="flow-arrow">➔</div>
 
-      <div class="step-node">
-        <div class="icon-circle">📱</div>
+      <div class="step-node" data-step="02">
+        <div class="icon-circle" data-step="02">📱</div>
         <h3>UI/UX Wireframing</h3>
         <p>Creating intuitive designs and interactive prototypes for a seamless user experience.</p>
       </div>
 
       <div class="flow-arrow">➔</div>
 
-      <div class="step-node">
-        <div class="icon-circle">🛠️</div>
+      <div class="step-node" data-step="03">
+        <div class="icon-circle" data-step="03">🛠️</div>
         <h3>App Development</h3>
         <p>Coding your app using modern tech stacks for iOS & Android.</p>
       </div>
 
       <div class="flow-arrow">➔</div>
 
-      <div class="step-node">
-        <div class="icon-circle">📤</div>
+      <div class="step-node" data-step="04">
+        <div class="icon-circle" data-step="04">📤</div>
         <h3>Store Deployment</h3>
         <p>Submitting your app to Play Store & App Store with full optimization.</p>
       </div>
