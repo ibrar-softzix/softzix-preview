@@ -123,7 +123,7 @@ ul.nav-list.right-end-btn li.hidemobile a.btn-round-:hover{transform:translateY(
 }
 .glass-btn-secondary:hover{background:rgba(255,255,255,.85);transform:translateY(-1px);color:var(--g-blue)!important}
 .glass-btn-secondary i{font-size:12px}
-.link-prb{background:rgba(255,255,255,.6)!important;color:var(--g-ink)!important;border:1px solid rgba(255,255,255,.9)!important;box-shadow:0 0 0 1px rgba(15,23,42,.07)!important;backdrop-filter:blur(12px)}
+.link-prb{background:rgba(255,255,255,.6)!important;color:var(--g-ink)!important;border:1px solid rgba(255,255,255,.9)!important;box-shadow:0 0 0 1px rgba(15,23,42,.07)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 
 /* ---------- Glass surface mixin (applied per selector) ---------- */
 .service-sec-list, .solution-card, .adv-card, .cx-item, .work-card, .statistics,
@@ -158,7 +158,7 @@ section.hero-card-web{padding:64px 0 84px!important;overflow:visible!important}
 .video-intro-pp .video-link{
   background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.95);
   box-shadow:0 0 0 1px rgba(15,23,42,.06), 0 10px 22px -12px rgba(0,0,254,.45);
-  backdrop-filter:blur(12px);
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
 }
 .title-hero-oth p{color:var(--g-muted)}
 .title-hero-oth p span{color:var(--g-ink)}
@@ -377,7 +377,7 @@ section.breadcrumb-area{background:transparent!important;padding-top:56px!import
 .bread-menu{
   padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.72);
   border:1px solid rgba(255,255,255,.92);box-shadow:0 0 0 1px rgba(15,23,42,.05), 0 8px 20px -14px rgba(15,23,80,.3);
-  backdrop-filter:blur(14px);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
 }
 .bread-menu a{color:#2E365C;font-weight:600}
 .bread-title h1{color:var(--g-ink)!important;font-weight:800}
@@ -443,7 +443,7 @@ body.sz-min section.fintech-benefits{
 .solution-links a{
   background:rgba(255,255,255,.66);border:1px solid rgba(255,255,255,.92);color:#1B2147;font-weight:600;
   box-shadow:0 0 0 1px rgba(15,23,42,.06), 0 8px 18px -12px rgba(15,23,80,.3);
-  backdrop-filter:blur(12px);
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
 }
 .solution-links a:hover{color:var(--g-blue);border-color:rgba(0,0,254,.3)}
 .travel-solutions-sec h2, .adv-head h2{font-weight:800}
@@ -488,7 +488,7 @@ footer .footer- p a{color:#E2E8F0}
   background:rgba(255,255,255,.86)!important;
   backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);
 }
-.estimate-modal{background:rgba(255,255,255,.9);backdrop-filter:blur(24px)}
+.estimate-modal{background:rgba(255,255,255,.9);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px)}
 a.toggle{background:rgba(255,255,255,.7)!important;border-color:rgba(255,255,255,.9)!important;box-shadow:0 0 0 1px rgba(15,23,42,.06)}
 
 /* ---------- Responsive ---------- */
@@ -569,7 +569,7 @@ section.cta-area .container::after{
   background:radial-gradient(circle, rgba(255,255,255,.22), rgba(255,255,255,0) 68%);pointer-events:none;
 }
 section.cta-area .container > .row > div > .common-heading{
-  background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;backdrop-filter:none!important;
+  background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
 }
 section.cta-area .common-heading{text-align:left!important}
 section.cta-area .common-heading .section-tag{justify-content:flex-start}
@@ -615,3 +615,269 @@ footer .footer- p{color:#A9B4D6!important}
 }
 .softzix-fluid-section .cta-card-premium .text-radius, .softzix-fluid-section .cta-card-premium .text-animation{color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important}
 .strips-track img{filter:grayscale(1) contrast(1.6) brightness(.72)!important;opacity:.9!important}
+
+/* ==========================================================================
+   DROPDOWN FIX (Safari bleed-through, stacking, Company width) — 26 Dec 2026
+   ========================================================================== */
+/* Header always above page content (hero cards, floating stat pills z<=5) */
+header.main-header, header.header-pr{z-index:1000!important}
+header .menu-header, header .custom-nav, header ul.nav-list, header ul.nav-list > li.sbmenu{isolation:auto}
+header li.sbmenu > .nx-dropdown{
+  z-index:1100!important;
+  background:rgba(255,255,255,.95)!important;
+  -webkit-backdrop-filter:blur(28px) saturate(180%)!important;
+  backdrop-filter:blur(28px) saturate(180%)!important;
+  border:1px solid rgba(15,23,42,.08)!important;
+  box-shadow:0 24px 56px -12px rgba(13,18,51,.18), 0 4px 16px -4px rgba(13,18,51,.08)!important;
+  border-radius:20px;
+}
+/* hero showcase + floating stat badges stay below the header */
+.hero-images, .hero-images .hero-img{z-index:1}
+.glass-pill, .glass-pill-a, .glass-pill-b, .glass-pill-c{z-index:3!important}
+section.hero-card-web, .hero-card-web .hero-main-rp{z-index:1}
+
+/* Single-column Company dropdown: compact, right-aligned under its trigger */
+@media (min-width:992px){
+  header li.sbmenu.rpdropdown > .nx-dropdown.menu-dorpdown:not([style*="width"]){
+    width:250px!important;min-width:240px!important;max-width:270px!important;
+    left:auto!important;right:0!important;
+  }
+  header li.sbmenu.rpdropdown > .nx-dropdown.menu-dorpdown:not([style*="width"]) .sub-menu-column{width:100%}
+  header li.sbmenu.rpdropdown > .nx-dropdown.menu-dorpdown:not([style*="width"]) ul{display:grid;grid-template-columns:1fr;gap:2px}
+  header li.sbmenu.rpdropdown > .nx-dropdown.menu-dorpdown:not([style*="width"]) a{white-space:nowrap}
+
+  /* Multi-column mega menus: balanced spacing, stay inside the viewport */
+  header li.sbmenu > .nx-dropdown .sub-menu-center-block{gap:6px 20px!important;justify-content:stretch!important}
+  header li.sbmenu:not(.rpdropdown) > .nx-dropdown{max-width:calc(100vw - 48px)!important}
+  header li.sbmenu > .nx-dropdown .sub-menu-column{min-width:0}
+  header li.sbmenu > .nx-dropdown a{transition:background .15s ease,color .15s ease}
+}
+/* Mobile drawer + its backdrop must stay above the header */
+.m-backdrop{z-index:1004!important}
+nav#main-nav{z-index:1005!important}
+.softzixofcanvas{z-index:1006!important}
+.sz-backdrop{z-index:1005!important}
+.side-panel{z-index:1006!important}
+.estimate-overlay{z-index:1007!important}
+.estimate-modal{z-index:1008!important}
+
+/* ==========================================================================
+   CAREER PAGE — premium glass layout (body.sz-career)
+   ========================================================================== */
+body.sz-career{--cg-bg:rgba(255,255,255,.62);--cg-brd:1px solid rgba(255,255,255,.88);--cg-shadow:0 1px 0 #fff inset, 0 0 0 1px rgba(15,23,42,.05), 0 30px 60px -30px rgba(15,23,80,.30)}
+
+/* Inner hero */
+body.sz-career section.breadcrumb-area{padding:34px 0 0!important}
+body.sz-career .breadcrumb-area .text-block{padding:0}
+body.sz-career .breadcrumb-area .container{padding-top:0!important}
+body.sz-career .bread-inner{
+  position:relative;overflow:hidden;text-align:center;
+  padding:64px 32px 60px;border-radius:32px;
+  background:
+    radial-gradient(50% 120% at 0% 0%, rgba(0,0,254,.12), transparent 60%),
+    radial-gradient(45% 120% at 100% 100%, rgba(254,0,0,.08), transparent 60%),
+    linear-gradient(160deg, rgba(255,255,255,.78), rgba(255,255,255,.52));
+  border:var(--cg-brd);
+  box-shadow:var(--cg-shadow);
+  -webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);
+}
+body.sz-career .bread-inner::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(15,23,80,.10) 1px, transparent 1.2px);background-size:22px 22px;
+  -webkit-mask-image:radial-gradient(ellipse at 50% 0%, #000, transparent 75%);mask-image:radial-gradient(ellipse at 50% 0%, #000, transparent 75%);
+}
+body.sz-career .bread-inner > *{position:relative}
+body.sz-career .breadcrumb-area .bread-menu{
+  display:inline-flex!important;width:auto;margin:0 auto 20px;padding:8px 18px;border-radius:999px;
+  background:rgba(255,255,255,.78);border:1px solid rgba(255,255,255,.95);
+  box-shadow:0 0 0 1px rgba(15,23,42,.05), 0 8px 20px -14px rgba(15,23,80,.3);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+}
+body.sz-career .breadcrumb-area .bread-menu ul{justify-content:center}
+body.sz-career .breadcrumb-area .bread-menu a{font-size:13px;letter-spacing:.02em;color:#2E365C;font-weight:600}
+body.sz-career .breadcrumb-area .bread-menu li + li::before{color:#9AA3C7}
+body.sz-career .breadcrumb-area .bread-title h1{
+  font-size:clamp(2.4rem,4.6vw,3.6rem)!important;line-height:1.08;letter-spacing:-.02em;margin:0;
+  background:linear-gradient(100deg,#0d1233 30%,#0000FE 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent!important;
+}
+
+/* Culture: Grow your career with us */
+body.sz-career section.about-agencys{background:transparent!important;padding:40px 0 24px!important}
+body.sz-career section.about-agencys > .container{
+  position:relative;overflow:hidden;
+  padding:52px 56px!important;border-radius:32px;
+  background:linear-gradient(160deg, rgba(255,255,255,.74), rgba(255,255,255,.50));
+  border:var(--cg-brd);box-shadow:var(--cg-shadow);
+  -webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);
+}
+body.sz-career section.about-agencys .row{align-items:center}
+body.sz-career section.about-agencys h2.mb20{font-size:clamp(1.9rem,3vw,2.6rem);letter-spacing:-.02em;margin-bottom:18px!important}
+body.sz-career section.about-agencys .common-heading p{font-size:1.04rem;line-height:1.75;color:#3B4368}
+body.sz-career section.about-agencys .image-block{position:relative;margin:0;padding:12px;border-radius:26px;background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.95);box-shadow:0 0 0 1px rgba(15,23,42,.05), 0 30px 60px -28px rgba(15,23,80,.38)}
+body.sz-career section.about-agencys .image-block img{display:block;width:100%;border-radius:18px!important;aspect-ratio:4/3.4;object-fit:cover}
+body.sz-career .linkedin-profile-card{
+  position:absolute;left:28px;bottom:28px;display:inline-flex;align-items:center;gap:10px;
+  padding:8px 14px 8px 8px;border-radius:14px;background:rgba(255,255,255,.92);
+  border:1px solid rgba(15,23,42,.08);box-shadow:0 16px 32px -14px rgba(13,18,51,.30);
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);
+}
+body.sz-career .linkedin-profile-card .li-info{width:32px;height:32px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;background:#0A66C2;color:#fff;margin:0}
+body.sz-career .linkedin-profile-card .li-info i{color:#fff;font-size:16px}
+body.sz-career .linkedin-profile-card .li-link{color:#0d1233!important;font-weight:700;font-size:14px;text-decoration:none}
+
+/* Benefits / perks cards */
+body.sz-career section.service-block.bg-gradient7{background:transparent!important;padding:56px 0 40px!important}
+body.sz-career section.service-block .common-heading span{
+  display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#0000FE;
+}
+body.sz-career section.service-block .common-heading span::before{content:"";width:22px;height:3px;border-radius:3px;background:#FE0000}
+body.sz-career section.service-block .common-heading h2{font-size:clamp(1.9rem,3vw,2.6rem);letter-spacing:-.02em;margin-top:12px}
+body.sz-career section.service-block .s-block.wide-sblock{
+  height:100%;display:flex;align-items:center;gap:18px;text-align:left;
+  padding:24px 24px!important;border-radius:22px;
+  background:linear-gradient(160deg, rgba(255,255,255,.78), rgba(255,255,255,.52));
+  border:var(--cg-brd);box-shadow:var(--cg-shadow);
+  -webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+body.sz-career section.service-block .s-block.wide-sblock:hover{transform:translateY(-3px);box-shadow:0 1px 0 #fff inset, 0 0 0 1px rgba(0,0,254,.10), 0 34px 60px -28px rgba(0,0,160,.32)}
+body.sz-career section.service-block .s-card-icon{
+  flex:none;width:76px;height:76px;margin:0!important;border-radius:18px;display:flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.85);border:1px solid rgba(15,23,42,.06);box-shadow:0 10px 22px -14px rgba(15,23,80,.35);
+}
+body.sz-career section.service-block .s-card-icon img{width:54px!important;height:54px!important;object-fit:contain}
+body.sz-career section.service-block .s-block-content h4{font-size:1.08rem;line-height:1.35;font-weight:700;color:#0d1233;margin:0}
+
+/* Current openings */
+body.sz-career section.contact-page#jobs{background:transparent!important;padding:48px 0 40px!important}
+body.sz-career #jobs .common-heading span{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#0000FE}
+body.sz-career #jobs .common-heading span::before{content:"";width:22px;height:3px;border-radius:3px;background:#FE0000}
+body.sz-career #jobs .common-heading h2{font-size:clamp(1.9rem,3vw,2.6rem);letter-spacing:-.02em;margin-top:12px}
+body.sz-career #jobs .common-heading p.mb60{margin-bottom:36px!important;color:#5A6285}
+body.sz-career #jobs .col-lg-10{width:100%;max-width:1040px}
+body.sz-career .career-card-div .accordion{display:grid;gap:22px;border:0;background:transparent}
+body.sz-career .career-card-div .accordion-item{
+  position:relative;overflow:hidden;border-radius:26px!important;margin:0!important;
+  background:linear-gradient(160deg, rgba(255,255,255,.80), rgba(255,255,255,.56))!important;
+  border:var(--cg-brd)!important;box-shadow:var(--cg-shadow);
+  -webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);
+}
+body.sz-career .career-card-div .accordion-item::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,#0000FE,#5B5BFF)}
+body.sz-career .career-card-div .accordion-header{margin:0;background:transparent!important;border:0!important}
+body.sz-career .career-card-div .accordion-button{
+  background:transparent!important;box-shadow:none!important;border:0!important;
+  padding:28px 36px 18px!important;
+  font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:1.55rem!important;font-weight:800!important;letter-spacing:-.015em;color:#0d1233!important;
+  cursor:default;
+}
+body.sz-career .career-card-div .accordion-button::after{display:none!important}
+body.sz-career .career-card-div .accordion-button:not(.collapsed){color:#0d1233!important}
+body.sz-career .career-card-div .accordion-collapse{display:block!important;height:auto!important}
+body.sz-career .career-card-div .accordion-body{padding:0 36px 32px!important;background:transparent!important}
+body.sz-career .career-card-div .data-reqs h5,
+body.sz-career .career-card-div .data-reqs h4{
+  font-family:Inter,sans-serif;font-size:12.5px!important;font-weight:700!important;letter-spacing:.09em;text-transform:uppercase;color:#0000FE!important;
+  padding:18px 0 8px!important;margin:0;
+}
+body.sz-career .career-card-div .data-reqs p{color:#3B4368;font-size:1rem;line-height:1.7;margin:0}
+body.sz-career .career-card-div .data-reqs br{display:none}
+body.sz-career .career-card-div .data-reqs p.career-pill{
+  display:inline-flex;align-items:center;gap:8px;margin:0 8px 0 0;
+  padding:7px 14px;border-radius:999px;font-size:13.5px;font-weight:600;color:#1B2147;
+  background:rgba(255,255,255,.86);border:1px solid rgba(15,23,42,.08);
+  box-shadow:0 6px 16px -12px rgba(15,23,80,.35);
+}
+body.sz-career .career-card-div .data-reqs p.career-pill::before{content:"";width:7px;height:7px;border-radius:50%;background:#0000FE}
+body.sz-career .career-card-div .data-reqs ul.list-ul{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:8px}
+body.sz-career .career-card-div .data-reqs ul.list-ul li{position:relative;padding:0 0 0 28px;color:#3B4368;line-height:1.65;list-style:none}
+body.sz-career .career-card-div .data-reqs ul.list-ul li::before{
+  content:"";position:absolute;left:0;top:6px;width:17px;height:17px;border-radius:50%;
+  background:rgba(0,0,254,.10) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.6 2.5L12 5.5' fill='none' stroke='%230000FE' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat;
+}
+body.sz-career .career-card-div .data-reqs > a[href^="mailto:"] h5{text-transform:none;letter-spacing:0;font-size:15px!important;color:#0d1233!important;padding-top:20px!important}
+body.sz-career .career-card-div .data-reqs > a[href^="mailto:"]{text-decoration:none}
+body.sz-career .career-card-div a.career-apply-btn{
+  display:inline-flex;align-items:center;gap:10px;margin-top:24px!important;
+  height:48px;padding:0 24px!important;border-radius:14px!important;
+  font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:700;font-size:15px;color:#fff!important;text-decoration:none;
+  background:linear-gradient(180deg,#2B2BFF 0%,#0000FE 55%,#0000D6 100%)!important;
+  border:1px solid rgba(255,255,255,.32);
+  box-shadow:0 1px 0 rgba(255,255,255,.42) inset, 0 14px 30px -12px rgba(0,0,254,.62);
+}
+body.sz-career .career-card-div a.career-apply-btn .circle{display:none}
+body.sz-career .career-card-div a.career-apply-btn i{font-size:12px;color:#fff}
+body.sz-career .career-card-div a.career-apply-btn:hover{transform:translateY(-1px);background:linear-gradient(180deg,#1F1FFF 0%,#0000E6 55%,#0000C0 100%)!important}
+
+/* Job application form (was an unstyled modal) */
+body.sz-career .popup-modals{padding:24px 0 72px;scroll-margin-top:110px}
+body.sz-career .popup-modals .modal{position:static!important;display:block!important;overflow:visible!important;background:transparent!important;padding:0 20px}
+body.sz-career .popup-modals .modal-dialog{max-width:820px;margin:0 auto!important;transform:none!important}
+body.sz-career .popup-modals .modal-content{
+  position:relative;overflow:hidden;border-radius:30px!important;
+  background:
+    radial-gradient(50% 90% at 0% 0%, rgba(0,0,254,.10), transparent 60%),
+    linear-gradient(160deg, rgba(255,255,255,.84), rgba(255,255,255,.60))!important;
+  border:var(--cg-brd)!important;box-shadow:var(--cg-shadow);
+  -webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);
+}
+body.sz-career .popup-modals .modal-header{display:flex;justify-content:center;border:0!important;padding:40px 40px 6px!important;background:transparent!important}
+body.sz-career .popup-modals .modal-header .common-heading h4{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:2rem;font-weight:800;letter-spacing:-.02em;color:#0d1233}
+body.sz-career .popup-modals .modal-header .closes{display:none!important}
+body.sz-career .popup-modals .modal-body{padding:22px 40px 40px!important}
+body.sz-career .popup-modals .form-group{margin-bottom:16px}
+body.sz-career .popup-modals input[type=text],
+body.sz-career .popup-modals input[type=email],
+body.sz-career .popup-modals textarea{
+  width:100%;border-radius:14px!important;padding:14px 16px!important;
+  background:rgba(255,255,255,.88)!important;border:1px solid rgba(15,23,42,.10)!important;
+  box-shadow:0 1px 0 #fff inset!important;color:#0d1233!important;font-size:15px;
+  outline:none;transition:border-color .15s ease, box-shadow .15s ease;
+}
+body.sz-career .popup-modals textarea{min-height:130px;resize:vertical}
+body.sz-career .popup-modals input:focus, body.sz-career .popup-modals textarea:focus{border-color:rgba(0,0,254,.55)!important;box-shadow:0 0 0 4px rgba(0,0,254,.10)!important}
+body.sz-career .popup-modals input::placeholder, body.sz-career .popup-modals textarea::placeholder{color:#7A82A6}
+body.sz-career .popup-modals .custom-file{
+  padding:16px;border-radius:14px;border:1.5px dashed rgba(0,0,254,.30);background:rgba(255,255,255,.62);
+}
+body.sz-career .popup-modals input[type=file]{width:100%;font-size:14px;color:#3B4368}
+body.sz-career .popup-modals input[type=file]::file-selector-button{
+  margin-right:14px;padding:9px 16px;border-radius:10px;border:1px solid rgba(0,0,254,.18);
+  background:rgba(0,0,254,.07);color:#0000FE;font-weight:700;cursor:pointer;
+}
+body.sz-career .popup-modals .custom-file + p, body.sz-career .popup-modals .form-group p small{color:#5A6285}
+body.sz-career .popup-modals button[type=submit]{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  height:52px;padding:0 30px!important;border-radius:14px!important;
+  font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:700;font-size:15.5px;color:#fff!important;
+  background:linear-gradient(180deg,#2B2BFF 0%,#0000FE 55%,#0000D6 100%)!important;
+  border:1px solid rgba(255,255,255,.32);
+  box-shadow:0 1px 0 rgba(255,255,255,.42) inset, 0 14px 30px -12px rgba(0,0,254,.62);
+}
+body.sz-career .popup-modals button[type=submit] .circle{display:none}
+body.sz-career .popup-modals .fieldsets.mt20{text-align:center}
+@media (max-width:991px){
+  body.sz-career section.about-agencys > .container{padding:36px 28px!important}
+  body.sz-career section.about-agencys .image-block{margin-top:30px!important}
+}
+@media (max-width:640px){
+  body.sz-career section.breadcrumb-area{padding:18px 0 0!important}
+  body.sz-career .breadcrumb-area .container, body.sz-career section.about-agencys > .container{margin-left:12px;margin-right:12px;width:auto}
+  body.sz-career .bread-inner{padding:44px 20px 42px;border-radius:24px}
+  body.sz-career section.about-agencys > .container{padding:30px 22px!important;border-radius:24px}
+  body.sz-career section.service-block .s-block.wide-sblock{padding:18px!important;gap:14px}
+  body.sz-career section.service-block .s-card-icon{width:62px;height:62px;border-radius:15px}
+  body.sz-career section.service-block .s-card-icon img{width:44px!important;height:44px!important}
+  body.sz-career .career-card-div .accordion-button{padding:22px 20px 12px!important;font-size:1.3rem!important}
+  body.sz-career .career-card-div .accordion-body{padding:0 20px 24px!important}
+  body.sz-career .career-card-div .data-reqs p.career-pill{margin-bottom:6px}
+  body.sz-career .popup-modals{padding:12px 0 56px}
+  body.sz-career .popup-modals .modal{padding:0 12px}
+  body.sz-career .popup-modals .modal-content{border-radius:24px!important}
+  body.sz-career .popup-modals .modal-header{padding:30px 20px 4px!important}
+  body.sz-career .popup-modals .modal-body{padding:18px 20px 28px!important}
+  body.sz-career .popup-modals button[type=submit]{width:100%}
+}
+/* career polish */
+body.sz-career .bread-inner{align-items:center!important}
+body.sz-career .breadcrumb-area .bread-title{width:100%;text-align:center}
+body.sz-career .career-card-div .data-reqs p.career-pill{background:#fff!important;border:1px solid rgba(0,0,254,.14)!important;box-shadow:0 6px 16px -12px rgba(15,23,80,.40)}
