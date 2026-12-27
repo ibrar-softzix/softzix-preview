@@ -3269,11 +3269,13 @@ body.sz-contact .sz-contact-map-sec iframe{display:block;width:100%;height:440px
 }
 
 /* ==========================================================================
-   NAVBAR FIT v17 — keep the full desktop navbar on laptops / small windows
-   >= 768px: full horizontal desktop navbar (links + Get a Quote), no hamburger
-   <= 767px: mobile hamburger + slide-out drawer (unchanged)
+   NAVBAR FIT v18 — navbar follows the hero layout breakpoint
+   >= 992px: hero is 2-column (text left + illustration right) -> full single-row
+             desktop navbar (all links + Get a Quote), no hamburger
+   <= 991px: hero stacks 1-column (illustration below text) -> 3-line hamburger
+             + slide-out drawer (base drawer rules live in softzix-modern.css <=1100px)
    ========================================================================== */
-@media (min-width:768px){
+@media (min-width:992px){
   header .custom-nav > ul.nav-list:not(.right-end-btn){display:flex!important;flex-wrap:nowrap!important;align-items:center}
   header .custom-nav > ul.nav-list:not(.right-end-btn) > li{flex:0 0 auto}
   header ul.nav-list.right-end-btn li.hidemobile{display:flex!important;flex-shrink:0}
@@ -3304,8 +3306,8 @@ body.sz-contact .sz-contact-map-sec iframe{display:block;width:100%;height:440px
   header ul.nav-list > li > a.menu-links{font-size:13px;padding:6px 8px}
   header ul.nav-list.right-end-btn li.hidemobile a.btn-round-::after{font-size:12.5px}
 }
-/* 900px-1023px */
-@media (min-width:900px) and (max-width:1023px){
+/* 992px-1023px */
+@media (min-width:992px) and (max-width:1023px){
   header .container-fluid.m-pad{padding:0 14px}
   header .menu-header{padding:0 8px 0 16px;gap:8px}
   header .dsk-logo img{width:96px;height:auto}
@@ -3317,34 +3319,8 @@ body.sz-contact .sz-contact-map-sec iframe{display:block;width:100%;height:440px
   header ul.nav-list.right-end-btn li.hidemobile a.btn-round-{padding:7px 12px;height:38px}
   header ul.nav-list.right-end-btn li.hidemobile a.btn-round-::after{font-size:12px}
 }
-@media (min-width:900px) and (max-width:939px){
-  header .dsk-logo img{width:92px;height:auto}
-  header ul.nav-list > li > a.menu-links{font-size:12px;padding:6px 6px}
-}
-/* 768px-899px (compact sizing extended to 899px so 860-899px does not overflow) */
-@media (min-width:768px) and (max-width:899px){
-  header .container-fluid.m-pad{padding:0 10px}
-  header .menu-header{padding:0 8px 0 12px;gap:6px}
-  header .dsk-logo img{width:84px;height:auto}
-  header .custom-nav{gap:2px}
-  header .custom-nav > ul.nav-list:not(.right-end-btn){gap:0}
-  header ul.nav-list > li > a.menu-links{font-size:11.5px;padding:5px 5px}
-  header ul.nav-list > li > a.menu-links i.arrow-icon{font-size:8px!important;margin-left:2px}
-  header ul.nav-list.right-end-btn{margin-left:4px;gap:2px}
-  header ul.nav-list.right-end-btn li.hidemobile a.btn-round-{padding:6px 10px;height:36px;border-radius:12px}
-  header ul.nav-list.right-end-btn li.hidemobile a.btn-round-::after{font-size:11.5px}
-}
-/* 768px-799px: extra-tight so Get a Quote stays inside the glass pill */
-@media (min-width:768px) and (max-width:799px){
-  header .container-fluid.m-pad{padding:0 8px}
-  header .menu-header{padding:0 6px 0 12px}
-  header ul.nav-list > li > a.menu-links{font-size:11.5px;padding:5px 3px}
-  header ul.nav-list > li > a.menu-links i.arrow-icon{margin-left:2px}
-  header ul.nav-list.right-end-btn{margin-left:3px}
-  header ul.nav-list.right-end-btn li.hidemobile a.btn-round-{padding:6px 9px}
-}
-/* 768px-1023px: desktop mega menus must fit inside the viewport (min-widths 820/1000px otherwise overflow) */
-@media (min-width:768px) and (max-width:1023px){
+/* 992px-1023px: desktop mega menus must fit inside the viewport */
+@media (min-width:992px) and (max-width:1023px){
   header li.sbmenu > .nx-dropdown,
   header li.sbmenu:not(.rpdropdown) > .nx-dropdown{min-width:0!important;max-width:calc(100vw - 32px)!important}
   header li.sbmenu:not(.rpdropdown) > .nx-dropdown,
