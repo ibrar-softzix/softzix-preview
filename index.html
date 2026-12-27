@@ -85,7 +85,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/softzix-modern.css">
-<link rel="stylesheet" href="assets/css/softzix-glass.css?v=7">
+<link rel="stylesheet" href="assets/css/softzix-glass.css?v=9">
 </head>
 
 <body class="sz-min">
@@ -1339,58 +1339,57 @@ document.addEventListener('DOMContentLoaded', function () {
             </div>
         </div>
 
-        <div class="row g-0 main-content-row">
-            <div class="col-lg-6 d-lg-block left-sticky-column">
-                <div class="sticky-inner-box">
-                    <img src="images/about/1st.png" alt="" class="fluid-img active" id="img1">
-                    <img src="images/about/2.png" alt="" class="fluid-img" id="img2">
-                    <img src="images/about/3.png" alt="" class="fluid-img" id="img3">
+        <div class="row g-0 main-content-row sz-why-grid">
+            <div class="col-lg-6 left-sticky-column sz-why-visual-col">
+                <div class="sticky-inner-box sz-why-showcase">
+                    <div class="sz-why-media">
+                        <img src="images/why-softzix-glass.png" alt="Softzix software engineering and product delivery" class="sz-why-img" width="1152" height="864" loading="lazy">
+                    </div>
+                    <div class="sz-why-strip">
+                        <div class="sz-why-pill"><span class="sz-why-pill-ico" aria-hidden="true"><i class="fas fa-bolt"></i></span><span>Agile Sprints</span></div>
+                        <div class="sz-why-pill"><span class="sz-why-pill-ico" aria-hidden="true"><i class="fas fa-user-group"></i></span><span>Dedicated Engineers</span></div>
+                        <div class="sz-why-pill"><span class="sz-why-pill-ico sz-why-pill-red" aria-hidden="true"><i class="fas fa-circle-check"></i></span><span>On-Time Delivery</span></div>
+                    </div>
                 </div>
             </div>
 
             <div class="col-lg-6 right-scroll-column">
-                <div class="content-scroll-wrapper">
-                    
-                    <div class="scroll-content-block" data-index="0">
-                        <span class="step-num">01</span>
+                <div class="content-scroll-wrapper sz-why-cards">
+
+                    <div class="scroll-content-block sz-why-card" data-index="0">
+                        <div class="sz-why-card-top">
+                            <span class="sz-why-ico" aria-hidden="true"><i class="fas fa-diagram-project"></i></span>
+                            <span class="step-num">01</span>
+                        </div>
                         <h2 class="text-white">Streamlined Project Management</h2>
-                        <div class="mobile-img d-lg-none mt-3 mb-3">
-                            <img src="images/about/1st.png" alt="" class="img-fluid rounded-4 shadow-lg">
-                        </div>
-                         <p>
-        We prioritize streamlined project management to maintain clarity, transparency, and efficiency across every phase of development, ensuring smooth execution and measurable results.
-    </p>
+                        <p>We prioritize streamlined project management to maintain clarity, transparency, and efficiency across every phase of development, ensuring smooth execution and measurable results.</p>
                     </div>
 
-                    <div class="scroll-content-block" data-index="1">
-                        <span class="step-num">02</span>
+                    <div class="scroll-content-block sz-why-card" data-index="1">
+                        <div class="sz-why-card-top">
+                            <span class="sz-why-ico" aria-hidden="true"><i class="fas fa-user-group"></i></span>
+                            <span class="step-num">02</span>
+                        </div>
                         <h2 class="text-white">A Dedicated Team of Experts</h2>
-                        <div class="mobile-img d-lg-none mt-3 mb-3">
-                            <img src="images/about/2.png" alt="" class="img-fluid rounded-4 shadow-lg">
-                        </div>
-                          <p>
-        Our dedicated team works collaboratively, blending technical expertise, creative thinking, and industry experience to deliver innovative solutions aligned with your business goals.
-    </p>
+                        <p>Our dedicated team works collaboratively, blending technical expertise, creative thinking, and industry experience to deliver innovative solutions aligned with your business goals.</p>
                     </div>
 
-                    <div class="scroll-content-block" data-index="2">
-                        <span class="step-num">03</span>
+                    <div class="scroll-content-block sz-why-card" data-index="2">
+                        <div class="sz-why-card-top">
+                            <span class="sz-why-ico" aria-hidden="true"><i class="fas fa-clock"></i></span>
+                            <span class="step-num">03</span>
+                        </div>
                         <h2 class="text-white">Completion of Project in Given Time</h2>
-                        <div class="mobile-img d-lg-none mt-3 mb-3">
-                            <img src="images/about/3.png" alt="" class="img-fluid rounded-4 shadow-lg">
-                        </div>
-                        <p>
-        With a disciplined workflow and proactive communication, we ensure every project is delivered on time without compromising quality, performance, or attention to detail.
-    </p>
-                        
-                        <div class="cta-card-premium mt-5">
-                            <h2 class="text-white" style="font-size: 24px;">Let's Start a <span class="text-radius text-light text-animation bg-b">New Project</span> Together</h2>
-                             <a href="contact.html" class="btn-main bg-btn3 lnk mt20">Request A Quote <i class="fas fa-chevron-right ms-2"></i><span class="circle"></span></a>
-                        </div>
+                        <p>With a disciplined workflow and proactive communication, we ensure every project is delivered on time without compromising quality, performance, or attention to detail.</p>
                     </div>
 
                 </div>
             </div>
+        </div>
+
+        <div class="cta-card-premium sz-why-cta">
+            <h2 class="text-white" style="font-size: 24px;">Let's Start a <span class="text-radius text-light text-animation bg-b">New Project</span> Together</h2>
+                             <a href="contact.html" class="btn-main bg-btn3 lnk mt20">Request A Quote <i class="fas fa-chevron-right ms-2"></i><span class="circle"></span></a>
         </div>
     </div>
 </section>
