@@ -33,10 +33,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/softzix-modern.css">
-<link rel="stylesheet" href="assets/css/softzix-glass.css?v=18">
+<link rel="stylesheet" href="assets/css/softzix-glass.css?v=21">
 </head>
 
-<body class="sz-min">
+<body class="sz-min sz-about-page">
     <!-- top progress bar start-->
     <div id="progress-bar"></div>
     <!-- top progress bar end -->
@@ -374,9 +374,6 @@
                   <!-- <li>
                      <a href="https://softzix.online/" class="menu-links">TOOLS</a>
                   </li> -->
-                 <li>
-                     <a href="saas.html" class="menu-links">Saas</a>
-                  </li>
                   <li class="sbmenu rpdropdown">
                      <a href="#" class="menu-links">Company<i class="fas fa-chevron-down arrow-icon" style="font-size:13px"></i></a>
 <div class="nx-dropdown menu-dorpdown">
@@ -385,7 +382,6 @@
             <div class="sub-menu-column smfull">
                 <ul>
                     <li><a href="about.html"><i class="fas fa-user"></i> About Us</a></li>
-                    <li><a href="shaikh-ibrar-azam"><i class="fas fa-user-tie"></i> Founder</a></li>
                     <li><a href="blog.html"><i class="fas fa-blog"></i> Blog</a></li>
                     <li><a href="career.html"><i class="fas fa-briefcase"></i> Career</a></li>
                     <li><a href="moments.html"><i class="fas fa-camera"></i> Moments at Softzix</a></li>
@@ -546,9 +542,6 @@
                       <!-- <li>
                     <a href="tools.html">Tools</a>
                   </li> -->         
-                   <li>
-                    <a href="saas.html">Saas</a>
-                  </li> 
                      
 
               
@@ -556,7 +549,6 @@
                   <a href="#">Company</a>
                   <ul>
                      <li><a href="about.html"><i class="fas fa-user"></i> About Us</a></li>
-                     <li><a href="shaikh-ibrar-azam"><i class="fas fa-user-tie"></i> Founder</a></li>
                      <li><a href="Blog.html"><i class="fas fa-blog"></i> Blog</a></li>
                      <li><a href="career.html"><i class="fas fa-briefcase"></i> Career</a></li>
                      <li><a href="moments.html"><i class="fas fa-camera"></i> Moments at Softzix</a></li>
@@ -751,64 +743,96 @@
     
     
    <!--Start About-->
-     <section class="softzix-about-section">
-  <div class="softzix-container">
-    <div class="softzix-text-side">
+     <section class="softzix-about-section sz-about-hero">
+  <div class="sz-about-mesh" aria-hidden="true"></div>
+  <div class="softzix-container sz-about-hero-grid">
+    <div class="softzix-text-side sz-about-hero-copy">
+      <nav class="sz-about-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>About Us</span></nav>
+      <span class="sz-about-eyebrow">About Softzix</span>
       <h1>About Us</h1>
      <p class="softzix-para">
         We are a creative team dedicated to building exceptional digital experiences that inspire and engage. Our passion lies in transforming ideas into reality through innovative design and cutting-edge technology. With years of experience in the industry, we've helped countless businesses establish their digital presence and achieve their goals. Our approach combines creativity, strategy, and technical excellence to deliver solutions that not only look stunning but also drive real results.
       </p>
-      <a href="contact.html" class="lnk btn-main bg-btn">Get Started<i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
+      <div class="sz-about-hero-actions">
+        <a href="contact.html" class="lnk btn-main bg-btn sz-about-btn">Get Started<i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
+        <a href="tel:9827798677" class="sz-about-btn-ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>+91 98277-98677</span></a>
+      </div>
     </div>
 
-    <div class="softzix-image-side">
-      <div class="softzix-rotating-dashed-circle"></div>
-      
-      <div class="softzix-img-holder">
-        <img src="images/about/company-about.png" alt="About Image">
+    <div class="softzix-image-side sz-about-hero-visual">
+      <div class="sz-about-visual-card">
+        <div class="softzix-rotating-dashed-circle"></div>
+        <div class="softzix-img-holder sz-about-photo">
+          <img src="images/about/company-about.png" alt="About Image">
+        </div>
       </div>
     </div>
   </div>
 </section>
   <!--End About-->
   <!--Start why-choose-->
-  <section class="why-choose-section">
+  <section class="why-choose-section sz-about-why">
   <div class="why-choose-main-wrapper">
-    <div class="why-choose-container">
+    <div class="why-choose-container sz-about-why-grid">
       
-      <div class="why-left-content">
+      <div class="why-left-content sz-about-why-card">
+        <span class="sz-about-kicker">Our Approach</span>
         <h2 class="why-title">Why Choose Us</h2>
         <p class="why-subtitle">
           We are a creative team dedicated to building exceptional digital experiences that inspire and engage. Our passion lies in transforming ideas into reality through innovative design and cutting-edge technology.
 
         </p>
 
-        <div class="progress-wrapper">
-          <div class="skill-item">
-            <div class="skill-info"><span>Research and Analysis</span></div>
-            <div class="progress-line"><span class="research"></span></div>
+        <div class="progress-wrapper sz-about-skills">
+          <div class="skill-item sz-about-skill">
+            <span class="sz-about-skill-ic sz-tone-cobalt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+            <div class="sz-about-skill-body">
+              <div class="skill-info"><span>Research and Analysis</span><span class="sz-about-skill-pct">90%</span></div>
+              <div class="progress-line"><span class="research"></span></div>
+            </div>
           </div>
-          <div class="skill-item">
-            <div class="skill-info"><span>Negotiation and Power</span></div>
-            <div class="progress-line"><span class="negotiation"></span></div>
+          <div class="skill-item sz-about-skill">
+            <span class="sz-about-skill-ic sz-tone-crimson"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 7h14"/><path d="m5 7-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></svg></span>
+            <div class="sz-about-skill-body">
+              <div class="skill-info"><span>Negotiation and Power</span><span class="sz-about-skill-pct">75%</span></div>
+              <div class="progress-line"><span class="negotiation"></span></div>
+            </div>
           </div>
-          <div class="skill-item">
-            <div class="skill-info"><span>Creative and Innovative Solutions</span></div>
-            <div class="progress-line"><span class="creative"></span></div>
+          <div class="skill-item sz-about-skill">
+            <span class="sz-about-skill-ic sz-tone-indigo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></span>
+            <div class="sz-about-skill-body">
+              <div class="skill-info"><span>Creative and Innovative Solutions</span><span class="sz-about-skill-pct">85%</span></div>
+              <div class="progress-line"><span class="creative"></span></div>
+            </div>
           </div>
-          <div class="skill-item">
-            <div class="skill-info"><span>Transparency and Case of Work</span></div>
-            <div class="progress-line"><span class="transparency"></span></div>
+          <div class="skill-item sz-about-skill">
+            <span class="sz-about-skill-ic sz-tone-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
+            <div class="sz-about-skill-body">
+              <div class="skill-info"><span>Transparency and Case of Work</span><span class="sz-about-skill-pct">95%</span></div>
+              <div class="progress-line"><span class="transparency"></span></div>
+            </div>
           </div>
         </div>
       </div>
 
-      <div class="why-right-stats">
+      <div class="why-right-stats sz-about-stats">
         
-        <div class="statt-box"><h3>350+</h3><p>Project Done</p></div>
-        <div class="statt-box"><h3>300+</h3><p>API's</p></div>
-         <div class="statt-box"><h3>300+</h3><p>Happy Clients</p></div>
-        <div class="statt-box"><h3>20+</h3><p>Team Members</p></div>
+        <div class="statt-box sz-about-stat sz-tone-cobalt">
+          <span class="sz-about-stat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5 12 3l9 4.5-9 4.5z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></svg></span>
+          <h3>350+</h3><p>Project Done</p>
+        </div>
+        <div class="statt-box sz-about-stat sz-tone-crimson">
+          <span class="sz-about-stat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span>
+          <h3>300+</h3><p>API's</p>
+        </div>
+        <div class="statt-box sz-about-stat sz-tone-indigo">
+          <span class="sz-about-stat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>
+          <h3>300+</h3><p>Happy Clients</p>
+        </div>
+        <div class="statt-box sz-about-stat sz-tone-teal">
+          <span class="sz-about-stat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 20v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V20"/><circle cx="9" cy="7" r="3.5"/><path d="M22 20v-1.5a4 4 0 0 0-3-3.8M16 3.7a3.5 3.5 0 0 1 0 6.6"/></svg></span>
+          <h3>20+</h3><p>Team Members</p>
+        </div>
        
       </div>
 
@@ -816,21 +840,22 @@
   </div>
 </section>
   <!--End why-choose-->
-  <section class="highlight-section" id="highlights">
-    <div class="highlight-container">
-        <div class="h-sticky-left">
-            
+  <section class="highlight-section sz-about-mission" id="highlights">
+    <div class="highlight-container sz-about-mission-grid">
+        <div class="h-sticky-left sz-about-mission-intro">
+            <span class="sz-about-kicker sz-about-kicker-light">What Drives Us</span>
             <h2>
                 Our Mission
             </h2>
             <p>
                 To empower businesses by delivering innovative digital solutions that bridge the gap between complex challenges and simplified technology. We strive for excellence in every line of code we write.
             </p>
+            <a href="contact.html" class="sz-about-mission-link">Get Started <span aria-hidden="true">&rarr;</span></a>
         </div>
 
-        <div class="h-scroll-right">
-            <div class="h-list-item">
-                <div class="h-icon color-1"><i class="fa-solid fa-star"></i></div>
+        <div class="h-scroll-right sz-about-mission-cards">
+            <div class="h-list-item sz-about-mission-card sz-tone-cobalt">
+                <div class="sz-about-mission-top"><div class="h-icon color-1"><i class="fa-solid fa-star"></i></div><span class="sz-about-num">01</span></div>
                 <div class="h-info">
                     <h3>Unmatched Service</h3>
                     <p>
@@ -838,9 +863,8 @@
                     </p>
                 </div>
             </div>
-
-            <div class="h-list-item">
-                <div class="h-icon color-2"><i class="fa-solid fa-layer-group"></i></div>
+            <div class="h-list-item sz-about-mission-card sz-tone-crimson">
+                <div class="sz-about-mission-top"><div class="h-icon color-2"><i class="fa-solid fa-layer-group"></i></div><span class="sz-about-num">02</span></div>
                 <div class="h-info">
                     <h3>Specific Solutions</h3>
                     <p>
@@ -848,9 +872,8 @@
                     </p>
                 </div>
             </div>
-
-            <div class="h-list-item">
-                <div class="h-icon color-3"><i class="fa-solid fa-briefcase"></i></div>
+            <div class="h-list-item sz-about-mission-card sz-tone-indigo">
+                <div class="sz-about-mission-top"><div class="h-icon color-3"><i class="fa-solid fa-briefcase"></i></div><span class="sz-about-num">03</span></div>
                 <div class="h-info">
                     <h3>Proven Experience</h3>
                     <p>
@@ -858,9 +881,8 @@
                     </p>
                 </div>
             </div>
-
-            <div class="h-list-item">
-                <div class="h-icon color-1"><i class="fa-solid fa-microchip"></i></div>
+            <div class="h-list-item sz-about-mission-card sz-tone-teal">
+                <div class="sz-about-mission-top"><div class="h-icon color-1"><i class="fa-solid fa-microchip"></i></div><span class="sz-about-num">04</span></div>
                 <div class="h-info">
                     <h3>Advanced Technology</h3>
                     <p>
@@ -874,11 +896,11 @@
     </div>
 </section>
 <!--founder-->
-<section class="timeline-section">
+<section class="timeline-section sz-about-leaders">
       <div class="container">
 
     
-         <div class="timeline-item animate-left">
+         <div class="timeline-item animate-left sz-about-person">
             <div class="timeline-img">
                <img src="images/ourteam/founder.jpg"
                   alt="Meeting">
@@ -907,7 +929,7 @@
             <div class="line-dot"></div>
             <div class="line-segment"></div>
          </div>
-         <div class="timeline-item reversed animate-right">
+         <div class="timeline-item reversed animate-right sz-about-person">
                    <div class="timeline-img">
                <img src="images/ourteam/director.jpg"
                   alt="Meeting">
@@ -932,6 +954,21 @@
     
       </div>
    </section>
+  <section class="sz-about-cta-sec">
+    <div class="container">
+      <div class="sz-about-cta">
+        <div class="sz-about-cta-copy">
+          <span class="sz-about-cta-kicker">Softzix Private Limited</span>
+          <p class="sz-about-cta-title">Have a project in mind? Let&rsquo;s build it together.</p>
+          <p class="sz-about-cta-sub">Share your idea with our team and we&rsquo;ll get back to you with the right solution.</p>
+        </div>
+        <div class="sz-about-cta-actions">
+          <a href="contact.html" class="sz-about-cta-btn">Contact Us <span aria-hidden="true">&rarr;</span></a>
+          <a href="tel:9827798677" class="sz-about-cta-phone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>+91 98277-98677</a>
+        </div>
+      </div>
+    </div>
+  </section>
     <!--Start Footer-->
     <footer>
         <!--<div class="footer-row1">-->
@@ -1020,7 +1057,6 @@
                      <li><a href="fintech-software.html">Fintech Software</a></li>
                             <li><a href="travel-software-development.html">Tours & Travels Software</a></li>
                             <li><a href="about.html">About Us</a></li>
-                            <li><a href="shaikh-ibrar-azam">Founder</a></li>
                      <li><a href="contact.html">Contact Us</a></li>
                         </ul>
                     </div>
