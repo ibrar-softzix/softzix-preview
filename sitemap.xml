@@ -1,282 +1,418 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-
-<url>
-  <loc>https://softzix.com/</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://softzix.com/index.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/web-development.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/app-development.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/digital-marketing.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/web-hosting.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/company-registration.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/travel-software-development.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/fintech-software.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/marketing-tools.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/crm-software.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/hr-management.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/gym-management.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/ecommerce-portal.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/billing-and-invoice.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/retail-pos.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/restaurant-pos.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/hospital-software.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/school-software.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/pharmacy-software.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/clinic-management.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/realestate-software.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/courier-logistics.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/online-education-software.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/job-portal.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/loan-management.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/news-portal.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/portfolio.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/flight-api.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/bus-api.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/hotel-api.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/tour-packages-api.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/aeps-api.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/payout-api.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/upi-payout-api.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/dmt-api.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/upi-payment-gateway.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/aadhar-verification.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/pan-verification.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/gst-verification.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/bank-ac-verification.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/cibil-verification-api.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/recharge.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/bbps.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/uti-pancard-api.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/whatsapp-api.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/about.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/blog.html</loc>
-  <lastmod>2024-04-15T21:37:02+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/career.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/contact.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/tools.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/terms.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/privacy.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://softzix.com/refund.html</loc>
-  <lastmod>2024-04-15T21:37:03+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://www.softzix.com/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/Blog.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/aadhar-verification.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/about.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/aeps-api.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/aeps-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/apis.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/app-development.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/b2b-b2c-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/b2b-b2c-travel-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/bank-ac-verification.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/bbps.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/bill-payment-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/billing-and-invoice.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/birthday-gallery.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/blog.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/bus-api.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/bus-booking-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/career.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/cibil-verification-api.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/clinic-management.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/company-registration.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/contact.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/courier-logistics.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/crif-highmark-api.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/crm-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/design.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/digital-marketing.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/dmt-api.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/ecommerce-portal.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/ecommerce-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/education-elearning-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/equifax-api.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/experian-api.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/fintech-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/flight-api.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/flight-booking-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/gift-voucher-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/gst-verification.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/gym-management.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/healthcare-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/home-services-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/hospital-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/hotel-api.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/hotel-booking-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/hr-management.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/job-portal.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/loan-management.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/marketing-tools.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/moments.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/money-transfer-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/nbfc-credit-bureau-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/neo-banking-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/news-portal.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/online-education-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/our-team.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/pan-verification.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/payout-api.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/pharmacy-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/portfolio.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/privacy.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/realestate-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/recharge-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/recharge.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/refund.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/reseller-travel-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/restaurant-pos.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/retail-pos.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/school-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/softzix-celebration.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/strategy-gallery.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/terms.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/tools.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/tour-package-software.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/tour-packages-api.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/transunion-cibil-api.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/travel-software-development.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/upi-payment-gateway.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/upi-payout-api.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/uti-pancard-api.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/web-development.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/web-hosting.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.softzix.com/whatsapp-api.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
 </urlset>
