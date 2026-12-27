@@ -2729,3 +2729,302 @@ body.sz-min section.sz-ind-sec::before{
   .sz-ind-hl-item strong{font-size:.92rem}
   .sz-ind-hl-item span{font-size:.66rem}
 }
+
+/* ==========================================================================
+   Softzix About + 3-Stat Bar Light Glassmorphism Redesign
+   ========================================================================== */
+section.about-sec-rpb.sz-about-redesign {
+  background: radial-gradient(circle at 12% 18%, rgba(37, 99, 235, 0.08), transparent 36%),
+              radial-gradient(circle at 88% 82%, rgba(225, 29, 72, 0.07), transparent 36%),
+              linear-gradient(180deg, #F7F9FF 0%, #F1F5FF 100%) !important;
+  padding: 76px 0 32px !important;
+  position: relative;
+}
+
+.sz-about-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.sz-about-card {
+  position: relative;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.84) !important;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.96) !important;
+  border-radius: 26px !important;
+  padding: 38px 36px !important;
+  box-shadow: 0 16px 42px rgba(15, 23, 42, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.95) !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: left !important;
+}
+
+.sz-about-card.sz-about-scale {
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.88) 0%, rgba(238, 242, 255, 0.82) 100%) !important;
+}
+
+.sz-about-glow {
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  filter: blur(55px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.sz-about-glow-blue {
+  top: -90px;
+  right: -70px;
+  background: rgba(37, 99, 235, 0.14);
+}
+
+.sz-about-glow-rose {
+  bottom: -90px;
+  right: -60px;
+  background: rgba(225, 29, 72, 0.11);
+}
+
+.sz-about-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.sz-about-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(37, 99, 235, 0.14);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  color: #1E293B;
+  margin-bottom: 18px;
+}
+
+.sz-about-pill .sz-pill-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #E11D48;
+  box-shadow: 0 0 0 3px rgba(225, 29, 72, 0.18);
+}
+
+.sz-about-h2 {
+  font-size: 32px !important;
+  line-height: 1.22 !important;
+  font-weight: 800 !important;
+  color: #0F172A !important;
+  letter-spacing: -0.025em !important;
+  margin: 0 0 18px !important;
+}
+
+.sz-about-h2 .sz-grad-text {
+  background: linear-gradient(135deg, #2563EB 0%, #4F46E5 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sz-about-ico-badge {
+  width: 50px;
+  height: 50px;
+  border-radius: 15px;
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.14), rgba(79, 70, 229, 0.18));
+  border: 1px solid rgba(37, 99, 235, 0.22);
+  color: #2563EB;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.12);
+}
+
+.sz-about-h3 {
+  font-size: 24px !important;
+  line-height: 1.28 !important;
+  font-weight: 800 !important;
+  color: #0F172A !important;
+  letter-spacing: -0.02em !important;
+  margin: 0 0 16px !important;
+}
+
+.sz-about-para {
+  font-size: 15px !important;
+  line-height: 1.72 !important;
+  color: #475569 !important;
+  margin: 0 0 24px !important;
+}
+
+.sz-about-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.sz-about-tags span {
+  font-size: 12px;
+  font-weight: 600;
+  color: #1E40AF;
+  background: rgba(239, 246, 255, 0.9);
+  border: 1px solid rgba(37, 99, 235, 0.14);
+  padding: 6px 13px;
+  border-radius: 999px;
+}
+
+.sz-about-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.sz-about-step {
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 14px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.sz-about-step b {
+  font-size: 11px;
+  font-weight: 800;
+  color: #2563EB;
+  letter-spacing: 0.06em;
+}
+
+.sz-about-step span {
+  font-size: 12px;
+  font-weight: 600;
+  color: #334155;
+  line-height: 1.3;
+}
+
+/* 3-Stat Bar */
+section.statistics-section.sz-stats-redesign {
+  background: linear-gradient(180deg, #F1F5FF 0%, #F7F9FF 100%) !important;
+  padding: 0 0 76px !important;
+}
+
+.sz-stats-bar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.sz-stat-item {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.98);
+  border-radius: 22px;
+  padding: 26px 28px;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.055), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.sz-stat-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(37, 99, 235, 0.10);
+  border-color: rgba(37, 99, 235, 0.22);
+}
+
+.sz-stat-ico {
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.sz-stat-ico-blue {
+  background: rgba(37, 99, 235, 0.11);
+  color: #2563EB;
+  border: 1px solid rgba(37, 99, 235, 0.16);
+}
+
+.sz-stat-ico-indigo {
+  background: rgba(79, 70, 229, 0.11);
+  color: #4F46E5;
+  border: 1px solid rgba(79, 70, 229, 0.16);
+}
+
+.sz-stat-ico-rose {
+  background: rgba(225, 29, 72, 0.10);
+  color: #E11D48;
+  border: 1px solid rgba(225, 29, 72, 0.16);
+}
+
+.sz-stat-copy {
+  text-align: left;
+}
+
+.sz-stat-num {
+  font-size: 36px;
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 65%, #4F46E5 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sz-stat-num .sz-plus {
+  color: #E11D48;
+  -webkit-text-fill-color: #E11D48;
+}
+
+.sz-stat-lbl {
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  color: #475569 !important;
+  margin: 4px 0 0 !important;
+}
+
+@media (max-width: 991px) {
+  .sz-about-grid {
+    grid-template-columns: 1fr;
+  }
+  .sz-stats-bar {
+    grid-template-columns: 1fr;
+  }
+  .sz-stat-item {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 575px) {
+  .sz-about-card {
+    padding: 26px 22px !important;
+  }
+  .sz-about-h2 {
+    font-size: 25px !important;
+  }
+  .sz-about-h3 {
+    font-size: 20px !important;
+  }
+  .sz-about-steps {
+    grid-template-columns: 1fr;
+  }
+}

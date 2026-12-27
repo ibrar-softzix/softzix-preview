@@ -85,7 +85,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/softzix-modern.css">
-<link rel="stylesheet" href="assets/css/softzix-glass.css?v=13">
+<link rel="stylesheet" href="assets/css/softzix-glass.css?v=14">
 </head>
 
 <body class="sz-min">
@@ -1258,24 +1258,43 @@ document.addEventListener('DOMContentLoaded', function () {
 
    <!--End Service-->
    <!--Start About-->
-   <section class="about-sec-rpb pad-tb">
+   <section class="about-sec-rpb sz-about-redesign pad-tb">
       <div class="container">
-         <div class="row justify-content-center text-center">
-            <div class="col-lg-10">
-               <div class="common-heading">
-                  <span class="section-tag">About Softzix</span>
-                  <h2 class="mb30">
-                     Your Technology Partner for Web, Mobile &amp; Custom Software
-                  </h2>
-                  <p class="para">
-                     Softzix Private Limited is a technology and custom software development company focused on building practical, high-impact digital products for businesses across India and beyond. Whether you need a custom web platform, a tailored SaaS product, a mobile app, or seamless system integrations, our engineering team delivers software built to perform in the real world.
-                  </p>
-                  <h2 class="mt30 mb30">
-                     Clean architecture. Modern design. Built to scale.
-                  </h2>
-                  <p class="para">
-                    We combine strong engineering fundamentals with modern development practices across web, mobile, and cloud technologies. From initial architecture and UI/UX design to launch and ongoing support, we work closely with your team to turn ideas into dependable software.
-                  </p>
+         <div class="sz-about-grid">
+            <!-- Left Main Editorial Card -->
+            <div class="sz-about-card sz-about-main">
+               <div class="sz-about-glow sz-about-glow-blue"></div>
+               <div class="sz-about-pill"><span class="sz-pill-dot"></span> ABOUT SOFTZIX</div>
+               <h2 class="sz-about-h2">
+                  Your Technology Partner for <span class="sz-grad-text">Web, Mobile &amp; Custom Software</span>
+               </h2>
+               <p class="sz-about-para">
+                  Softzix Private Limited is a technology and custom software development company focused on building practical, high-impact digital products for businesses across India and beyond. Whether you need a custom web platform, a tailored SaaS product, a mobile app, or seamless system integrations, our engineering team delivers software built to perform in the real world.
+               </p>
+               <div class="sz-about-tags">
+                  <span>Custom Web Platforms</span>
+                  <span>Tailored SaaS</span>
+                  <span>Mobile Apps</span>
+                  <span>System Integrations</span>
+               </div>
+            </div>
+
+            <!-- Right Engineering & Scale Card -->
+            <div class="sz-about-card sz-about-scale">
+               <div class="sz-about-glow sz-about-glow-rose"></div>
+               <div class="sz-about-ico-badge" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+               </div>
+               <h2 class="sz-about-h3">
+                  Clean architecture. Modern design. Built to scale.
+               </h2>
+               <p class="sz-about-para">
+                  We combine strong engineering fundamentals with modern development practices across web, mobile, and cloud technologies. From initial architecture and UI/UX design to launch and ongoing support, we work closely with your team to turn ideas into dependable software.
+               </p>
+               <div class="sz-about-steps">
+                  <div class="sz-about-step"><b>01</b><span>Architecture &amp; UI/UX</span></div>
+                  <div class="sz-about-step"><b>02</b><span>Engineering</span></div>
+                  <div class="sz-about-step"><b>03</b><span>Launch &amp; Support</span></div>
                </div>
             </div>
          </div>
@@ -1284,46 +1303,39 @@ document.addEventListener('DOMContentLoaded', function () {
    <!--End About-->
 
    <!--Start statistics-->
-   <div class="statistics-section bg-gradient6 pad-tb tilt3d">
+   <section class="statistics-section sz-stats-redesign">
       <div class="container">
-
-         <div class="row t-ctr justify-content-center">
-            <div class="col-lg-4 col-sm-6">
-               <div class="statistics">
-                  <div data-tilt data-tilt-max="20" data-tilt-speed="1000" class="statistics-img">
-                     <img src="images/icons/deal.svg" alt="happy" class="img-fluid" />
-                  </div>
-                  <div class="statnumb">
-                     <span class="counter">650</span><span>+</span>
-                     <p>Happy Clients</p>
-                  </div>
+         <div class="sz-stats-bar">
+            <div class="sz-stat-item">
+               <div class="sz-stat-ico sz-stat-ico-blue" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+               </div>
+               <div class="sz-stat-copy">
+                  <div class="sz-stat-num"><span class="counter">650</span><span class="sz-plus">+</span></div>
+                  <p class="sz-stat-lbl">Happy Clients</p>
                </div>
             </div>
-            <div class="col-lg-4 col-sm-6">
-               <div class="statistics">
-                  <div data-tilt data-tilt-max="20" data-tilt-speed="1000" class="statistics-img">
-                     <img src="images/icons/computers.svg" alt="project" class="img-fluid" />
-                  </div>
-                  <div class="statnumb counter-number">
-                     <span class="counter">740</span><span>+</span>
-                     <p>Projects Delivered</p>
-                  </div>
+            <div class="sz-stat-item">
+               <div class="sz-stat-ico sz-stat-ico-indigo" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+               </div>
+               <div class="sz-stat-copy">
+                  <div class="sz-stat-num"><span class="counter">740</span><span class="sz-plus">+</span></div>
+                  <p class="sz-stat-lbl">Projects Delivered</p>
                </div>
             </div>
-            <div class="col-lg-4 col-sm-6">
-               <div class="statistics mb0">
-                  <div data-tilt data-tilt-max="20" data-tilt-speed="1000" class="statistics-img">
-                     <img src="images/icons/team.png" alt="work" class="img-fluid" />
-                  </div>
-                  <div class="statnumb">
-                     <span class="counter">20</span><span>+</span>
-                     <p>Team Members</p>
-                  </div>
+            <div class="sz-stat-item">
+               <div class="sz-stat-ico sz-stat-ico-rose" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+               </div>
+               <div class="sz-stat-copy">
+                  <div class="sz-stat-num"><span class="counter">20</span><span class="sz-plus">+</span></div>
+                  <p class="sz-stat-lbl">Tech Specialists</p>
                </div>
             </div>
          </div>
       </div>
-   </div>
+   </section>
    <!--End statistics-->
    <!--why choose-->
  
