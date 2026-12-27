@@ -18,7 +18,7 @@
       var dd = li.querySelector(':scope > .nx-dropdown');
       if (!dd) return;
       function clamp() {
-        if (window.innerWidth <= 1100) return;
+        if (window.innerWidth <= 767) return;
         dd.style.marginLeft = '0px';
         var r = dd.getBoundingClientRect();
         var shift = 0;
