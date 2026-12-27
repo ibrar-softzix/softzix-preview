@@ -5542,3 +5542,33 @@ body.sz-apis-page .sz-apis-cta-btn{background:#fff;color:#0000FE!important;box-s
   footer .footer-row2 .row.sz-ftr-grid{grid-template-columns:minmax(0,1fr);gap:28px}
   footer .footer-row2 .row.sz-ftr-grid > .sz-ftr-apis{grid-column:auto}
 }
+
+/* ==========================================================================
+   v23 — Footer "API Solutions" trimmed to 5 links: single vertical column,
+   rebalanced 5-column desktop footer grid
+   ========================================================================== */
+footer ul.sz-ftr-api-list{
+  display:grid;grid-template-columns:minmax(0,1fr);column-gap:0;row-gap:0;
+}
+footer ul.sz-ftr-api-list li.sz-ftr-api-all{grid-column:auto;margin-top:10px!important}
+footer ul.sz-ftr-api-list li a{white-space:normal}
+@media (min-width:1200px){
+  footer .footer-row2 .row.sz-ftr-grid{
+    grid-template-columns:minmax(0,1.5fr) minmax(0,1.4fr) minmax(0,.95fr) minmax(0,1.05fr) minmax(0,1.1fr);
+    gap:36px 32px;
+  }
+}
+@media (max-width:1199px) and (min-width:992px){
+  footer .footer-row2 .row.sz-ftr-grid{
+    grid-template-columns:minmax(0,1.4fr) minmax(0,1.35fr) minmax(0,.9fr) minmax(0,1fr) minmax(0,1.1fr);
+    gap:30px 22px;
+  }
+  footer ul.sz-ftr-api-list li a{font-size:14px}
+}
+@media (max-width:991px){
+  footer ul.sz-ftr-api-list{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  footer ul.sz-ftr-api-list{grid-template-columns:minmax(0,1fr);column-gap:0}
+  footer ul.sz-ftr-api-list li a{font-size:14.5px}
+}
