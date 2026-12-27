@@ -1514,41 +1514,8 @@ document.addEventListener('DOMContentLoaded', function () {
          <img src="images/shape/shape-11.svg" alt="shape" />
       </div>
    </section>
-   <div class="estimate-overlay" id="estimateOverlay"></div>
 
-<div class="estimate-modal" id="estimateModal">
-   <div class="estimate-header">
-      <h3>Let's Get a Call in 30 Min</h3>
-      <span class="close-modal" id="closeEstimate">&times;</span>
-   </div>
-
-   <form action="contact-forms.php" method="POST">
-      <label>May We Know Your Name:</label>
-      <input type="text" name="name" placeholder="Your full name" required>
-
-      <label>Give Us Your Contact No.:</label>
-      <input type="tel" name="phone" placeholder="e.g. 9876543210" required>
-      
-
-      <button type="submit" name="submit">Submit</button>
-   </form>
-</div>
-<script>
-document.getElementById("openEstimate").onclick = function () {
-  document.getElementById("estimateModal").style.display = "block";
-  document.getElementById("estimateOverlay").style.display = "block";
-};
-
-document.getElementById("closeEstimate").onclick = closeModal;
-document.getElementById("estimateOverlay").onclick = closeModal;
-
-function closeModal() {
-  document.getElementById("estimateModal").style.display = "none";
-  document.getElementById("estimateOverlay").style.display = "none";
-}
-</script>
-
-   <!--End CTA-->
+<!--End CTA-->
 
    <!--Start Footer-->
    <footer>
