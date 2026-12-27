@@ -155,19 +155,30 @@
   }
 
 
-  /* Custom Glassmorphism Cursor (desktop fine-pointer only) */
+  /* Custom Softzix 3D Glass Arrow Cursor (desktop fine-pointer only) */
   function initCustomCursor() {
     if (!window.matchMedia) return;
     if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    if (doc.querySelector(".sz-cursor-dot")) return;
+    if (doc.querySelector(".sz-cursor-arrow")) return;
 
-    var dot = doc.createElement("div");
-    dot.className = "sz-cursor-dot";
-    var ring = doc.createElement("div");
-    ring.className = "sz-cursor-ring";
-    doc.body.appendChild(ring);
-    doc.body.appendChild(dot);
+    var ripple = doc.createElement("div");
+    ripple.className = "sz-cursor-ripple";
+
+    var arrow = doc.createElement("div");
+    arrow.className = "sz-cursor-arrow";
+    arrow.innerHTML =
+      '<svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">' +
+      '<defs>' +
+      '<linearGradient id="szCurBlue" x1="5" y1="3" x2="26" y2="27" gradientUnits="userSpaceOnUse"><stop stop-color="#2563EB"/><stop offset="1" stop-color="#4F46E5"/></linearGradient>' +
+      '<linearGradient id="szCurRed" x1="5" y1="3" x2="26" y2="27" gradientUnits="userSpaceOnUse"><stop stop-color="#E11D48"/><stop offset="1" stop-color="#F43F5E"/></linearGradient>' +
+      '</defs>' +
+      '<path d="M5 3.5L26.5 14.5L16.8 17.6L13.2 27.5L5 3.5Z" fill="url(#szCurBlue)" stroke="#FFFFFF" stroke-width="2.1" stroke-linejoin="round"/>' +
+      '<path class="sz-arrow-fill-red" d="M5 3.5L26.5 14.5L16.8 17.6L13.2 27.5L5 3.5Z" fill="url(#szCurRed)" stroke="#FFFFFF" stroke-width="2.1" stroke-linejoin="round"/>' +
+      '</svg>';
+
+    doc.body.appendChild(ripple);
+    doc.body.appendChild(arrow);
 
     var mx = -100, my = -100;
     var rx = -100, ry = -100;
@@ -178,56 +189,56 @@
     var inputSel = "input, textarea, select, [contenteditable='true']";
 
     function tick() {
-      rx += (mx - rx) * 0.18;
-      ry += (my - ry) * 0.18;
-      ring.style.transform = "translate3d(" + rx.toFixed(2) + "px, " + ry.toFixed(2) + "px, 0)";
+      rx += (mx - rx) * 0.22;
+      ry += (my - ry) * 0.22;
+      ripple.style.transform = "translate3d(" + rx.toFixed(2) + "px, " + ry.toFixed(2) + "px, 0)";
       rafId = window.requestAnimationFrame(tick);
     }
 
     doc.addEventListener("mousemove", function (e) {
       mx = e.clientX;
       my = e.clientY;
-      dot.style.transform = "translate3d(" + mx + "px, " + my + "px, 0)";
+      arrow.style.transform = "translate3d(" + mx + "px, " + my + "px, 0)";
       if (!visible) {
         rx = mx;
         ry = my;
-        ring.style.transform = "translate3d(" + rx + "px, " + ry + "px, 0)";
+        ripple.style.transform = "translate3d(" + rx + "px, " + ry + "px, 0)";
         visible = true;
         doc.documentElement.classList.add("sz-cursor-active");
-        dot.classList.add("is-visible");
-        ring.classList.add("is-visible");
+        arrow.classList.add("is-visible");
+        ripple.classList.add("is-visible");
         if (!rafId) rafId = window.requestAnimationFrame(tick);
       }
       var target = e.target;
       if (target && target.closest) {
         var isInput = !!target.closest(inputSel);
-        dot.classList.toggle("is-hidden", isInput);
-        ring.classList.toggle("is-hidden", isInput);
+        arrow.classList.toggle("is-hidden", isInput);
+        ripple.classList.toggle("is-hidden", isInput);
         var isInteractive = !isInput && !!target.closest(interactiveSel);
-        dot.classList.toggle("is-hover", isInteractive);
-        ring.classList.toggle("is-hover", isInteractive);
+        arrow.classList.toggle("is-hover", isInteractive);
+        ripple.classList.toggle("is-hover", isInteractive);
       }
     }, { passive: true });
 
     doc.addEventListener("mousedown", function () {
-      dot.classList.add("is-down");
-      ring.classList.add("is-down");
+      arrow.classList.add("is-down");
+      ripple.classList.add("is-down");
     });
 
     doc.addEventListener("mouseup", function () {
-      dot.classList.remove("is-down");
-      ring.classList.remove("is-down");
+      arrow.classList.remove("is-down");
+      ripple.classList.remove("is-down");
     });
 
     doc.documentElement.addEventListener("mouseleave", function () {
-      dot.classList.remove("is-visible");
-      ring.classList.remove("is-visible");
+      arrow.classList.remove("is-visible");
+      ripple.classList.remove("is-visible");
     });
 
     doc.documentElement.addEventListener("mouseenter", function () {
       if (visible) {
-        dot.classList.add("is-visible");
-        ring.classList.add("is-visible");
+        arrow.classList.add("is-visible");
+        ripple.classList.add("is-visible");
       }
     });
   }
