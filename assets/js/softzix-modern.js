@@ -185,7 +185,7 @@
     var visible = false;
     var rafId = null;
 
-    var interactiveSel = "a, button, [role='button'], .btn, .btn-main, .menu-links, .sz-srv-card, .sz-why-card, .sz-bento-card, .sz-cta-btn, .owl-dot, .owl-nav button, label";
+    var interactiveSel = "a, button, [role='button'], .btn, .btn-main, .menu-links, .sz-srv-card, .sz-why-card, .sz-bento-card, .sz-ind-card, .sz-ind-cta, .sz-cta-btn, .owl-dot, .owl-nav button, label";
     var inputSel = "input, textarea, select, [contenteditable='true']";
 
     function tick() {
