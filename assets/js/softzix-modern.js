@@ -154,6 +154,84 @@
     doc.querySelectorAll("img:not([alt])").forEach(function (img) { img.setAttribute("alt", ""); });
   }
 
+
+  /* Custom Glassmorphism Cursor (desktop fine-pointer only) */
+  function initCustomCursor() {
+    if (!window.matchMedia) return;
+    if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (doc.querySelector(".sz-cursor-dot")) return;
+
+    var dot = doc.createElement("div");
+    dot.className = "sz-cursor-dot";
+    var ring = doc.createElement("div");
+    ring.className = "sz-cursor-ring";
+    doc.body.appendChild(ring);
+    doc.body.appendChild(dot);
+
+    var mx = -100, my = -100;
+    var rx = -100, ry = -100;
+    var visible = false;
+    var rafId = null;
+
+    var interactiveSel = "a, button, [role='button'], .btn, .btn-main, .menu-links, .sz-srv-card, .sz-why-card, .sz-bento-card, .sz-cta-btn, .owl-dot, .owl-nav button, label";
+    var inputSel = "input, textarea, select, [contenteditable='true']";
+
+    function tick() {
+      rx += (mx - rx) * 0.18;
+      ry += (my - ry) * 0.18;
+      ring.style.transform = "translate3d(" + rx.toFixed(2) + "px, " + ry.toFixed(2) + "px, 0)";
+      rafId = window.requestAnimationFrame(tick);
+    }
+
+    doc.addEventListener("mousemove", function (e) {
+      mx = e.clientX;
+      my = e.clientY;
+      dot.style.transform = "translate3d(" + mx + "px, " + my + "px, 0)";
+      if (!visible) {
+        rx = mx;
+        ry = my;
+        ring.style.transform = "translate3d(" + rx + "px, " + ry + "px, 0)";
+        visible = true;
+        doc.documentElement.classList.add("sz-cursor-active");
+        dot.classList.add("is-visible");
+        ring.classList.add("is-visible");
+        if (!rafId) rafId = window.requestAnimationFrame(tick);
+      }
+      var target = e.target;
+      if (target && target.closest) {
+        var isInput = !!target.closest(inputSel);
+        dot.classList.toggle("is-hidden", isInput);
+        ring.classList.toggle("is-hidden", isInput);
+        var isInteractive = !isInput && !!target.closest(interactiveSel);
+        dot.classList.toggle("is-hover", isInteractive);
+        ring.classList.toggle("is-hover", isInteractive);
+      }
+    }, { passive: true });
+
+    doc.addEventListener("mousedown", function () {
+      dot.classList.add("is-down");
+      ring.classList.add("is-down");
+    });
+
+    doc.addEventListener("mouseup", function () {
+      dot.classList.remove("is-down");
+      ring.classList.remove("is-down");
+    });
+
+    doc.documentElement.addEventListener("mouseleave", function () {
+      dot.classList.remove("is-visible");
+      ring.classList.remove("is-visible");
+    });
+
+    doc.documentElement.addEventListener("mouseenter", function () {
+      if (visible) {
+        dot.classList.add("is-visible");
+        ring.classList.add("is-visible");
+      }
+    });
+  }
+
   /* Social icon glyphs: anchors that are empty get an accessible label (icons come from Font Awesome classes already present) */
   doc.addEventListener("DOMContentLoaded", function () {
     initDrawer();
@@ -163,5 +241,6 @@
     initDemo();
     initActive();
     initAlt();
+    initCustomCursor();
   });
 })();
