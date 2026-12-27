@@ -31,7 +31,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="assets/css/softzix-modern.css" rel="stylesheet"/>
-<link href="assets/css/softzix-glass.css?v=19" rel="stylesheet"/>
+<link href="assets/css/softzix-glass.css?v=20" rel="stylesheet"/>
 </head>
 <body class="sz-min sz-api-page sz-api-cat-other">
 <!-- top progress bar start-->
@@ -957,7 +957,7 @@
 <div class="col-lg-5">
 <div class="api-window-wrapper">
 <div class="api-window image-block upset">
-<img alt="Developer-First API" class="img-fluid no-shadow" src="img/build-with-us.png"/>
+<div class="sz-dev-console" data-sz-console><div class="sz-dev-chrome"><span class="sz-dev-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="sz-dev-host"><i class="fas fa-lock" aria-hidden="true"></i>api.softzix.com</span><span class="sz-dev-live"><i aria-hidden="true"></i>REST API</span></div><div class="sz-dev-endpoint"><span class="sz-dev-method">POST</span><code><span class="sz-dev-base">https://api.softzix.com</span>/<wbr>v1/<wbr>recharge/<wbr>mobile</div><div class="sz-dev-tabs" role="tablist" aria-label="Code language"><button type="button" class="sz-dev-tab is-active" role="tab" data-lang="curl" aria-selected="true">cURL</button><button type="button" class="sz-dev-tab" role="tab" data-lang="node" aria-selected="false">Node.js</button><button type="button" class="sz-dev-tab" role="tab" data-lang="php" aria-selected="false">PHP</button><button type="button" class="sz-dev-tab" role="tab" data-lang="python" aria-selected="false">Python</button></div><div class="sz-dev-code"><div class="sz-dev-codebar"><span class="sz-dev-label">Request</span><button type="button" class="sz-dev-copy" aria-label="Copy code"><i class="far fa-copy" aria-hidden="true"></i><span>Copy</span></button></div><pre class="sz-dev-pre is-active" data-lang="curl" tabindex="0"><code><span class="ln"><span class="k">curl</span> <span class="f">--request</span> POST \</span><span class="ln">  <span class="f">--url</span> https://api.softzix.com/v1/recharge/mobile \</span><span class="ln">  <span class="f">--header</span> <span class="s">'Accept: application/json'</span> \</span><span class="ln">  <span class="f">--header</span> <span class="s">'Content-Type: application/json'</span> \</span><span class="ln">  <span class="f">--header</span> <span class="s">'Authorization: Bearer szx_live_••••••••••••'</span> \</span><span class="ln">  <span class="f">--data</span> '{</span><span class="ln">    <span class="s">"reference_id"</span>: <span class="s">"RCH-50112"</span>,</span><span class="ln">    <span class="s">"mobile_number"</span>: <span class="s">"98XXXXXX10"</span>,</span><span class="ln">    <span class="s">"operator"</span>: <span class="s">"Jio"</span>,</span><span class="ln">    <span class="s">"circle"</span>: <span class="s">"Odisha"</span>,</span><span class="ln">    <span class="s">"amount"</span>: <span class="n">299</span></span><span class="ln">  }'</span></code></pre><pre class="sz-dev-pre" data-lang="node" tabindex="0"><code><span class="ln"><span class="k">const</span> response = <span class="k">await</span> fetch(<span class="s">"https://<span class="u">api.softzix.com</span>/v1/recharge/mobile"</span>, {</span><span class="ln">  method: <span class="s">"POST"</span>,</span><span class="ln">  headers: {</span><span class="ln">    <span class="s">"Accept"</span>: <span class="s">"application/json"</span>,</span><span class="ln">    <span class="s">"Content-Type"</span>: <span class="s">"application/json"</span>,</span><span class="ln">    <span class="s">"Authorization"</span>: <span class="s">"Bearer szx_live_••••••••••••"</span></span><span class="ln">  },</span><span class="ln">  body: JSON.stringify({</span><span class="ln">    <span class="s">"reference_id"</span>: <span class="s">"RCH-50112"</span>,</span><span class="ln">    <span class="s">"mobile_number"</span>: <span class="s">"98XXXXXX10"</span>,</span><span class="ln">    <span class="s">"operator"</span>: <span class="s">"Jio"</span>,</span><span class="ln">    <span class="s">"circle"</span>: <span class="s">"Odisha"</span>,</span><span class="ln">    <span class="s">"amount"</span>: <span class="n">299</span></span><span class="ln">  })</span><span class="ln">});</span><span class="ln"> </span><span class="ln"><span class="k">const</span> data = <span class="k">await</span> response.json();</span></code></pre><pre class="sz-dev-pre" data-lang="php" tabindex="0"><code><span class="ln"><span class="k">$ch</span> = curl_init(<span class="s">"https://<span class="u">api.softzix.com</span>/v1/recharge/mobile"</span>);</span><span class="ln">curl_setopt_array(<span class="k">$ch</span>, [</span><span class="ln">  <span class="f">CURLOPT_POST</span> =&gt; <span class="k">true</span>,</span><span class="ln">  <span class="f">CURLOPT_RETURNTRANSFER</span> =&gt; <span class="k">true</span>,</span><span class="ln">  <span class="f">CURLOPT_HTTPHEADER</span> =&gt; [</span><span class="ln">    <span class="s">"Accept: application/json"</span>,</span><span class="ln">    <span class="s">"Content-Type: application/json"</span>,</span><span class="ln">    <span class="s">"Authorization: Bearer szx_live_••••••••••••"</span></span><span class="ln">  ],</span><span class="ln">  <span class="f">CURLOPT_POSTFIELDS</span> =&gt; json_encode([</span><span class="ln">    <span class="s">"reference_id"</span> =&gt; <span class="s">"RCH-50112"</span>,</span><span class="ln">    <span class="s">"mobile_number"</span> =&gt; <span class="s">"98XXXXXX10"</span>,</span><span class="ln">    <span class="s">"operator"</span> =&gt; <span class="s">"Jio"</span>,</span><span class="ln">    <span class="s">"circle"</span> =&gt; <span class="s">"Odisha"</span>,</span><span class="ln">    <span class="s">"amount"</span> =&gt; <span class="n">299</span></span><span class="ln">  ])</span><span class="ln">]);</span><span class="ln"> </span><span class="ln"><span class="k">$response</span> = curl_exec(<span class="k">$ch</span>);</span></code></pre><pre class="sz-dev-pre" data-lang="python" tabindex="0"><code><span class="ln"><span class="k">import</span> requests</span><span class="ln"> </span><span class="ln">response = requests.post(</span><span class="ln">    <span class="s">"https://<span class="u">api.softzix.com</span>/v1/recharge/mobile"</span>,</span><span class="ln">    headers={</span><span class="ln">        <span class="s">"Accept"</span>: <span class="s">"application/json"</span>,</span><span class="ln">        <span class="s">"Content-Type"</span>: <span class="s">"application/json"</span>,</span><span class="ln">        <span class="s">"Authorization"</span>: <span class="s">"Bearer szx_live_••••••••••••"</span></span><span class="ln">    },</span><span class="ln">    json={</span><span class="ln">        <span class="s">"reference_id"</span>: <span class="s">"RCH-50112"</span>,</span><span class="ln">        <span class="s">"mobile_number"</span>: <span class="s">"98XXXXXX10"</span>,</span><span class="ln">        <span class="s">"operator"</span>: <span class="s">"Jio"</span>,</span><span class="ln">        <span class="s">"circle"</span>: <span class="s">"Odisha"</span>,</span><span class="ln">        <span class="s">"amount"</span>: <span class="n">299</span></span><span class="ln">    }</span><span class="ln">)</span><span class="ln"> </span><span class="ln"><span class="k">print</span>(response.json())</span></code></pre><div class="sz-dev-actions"><span class="sz-dev-hint">Softzix.com Developer Console</span><button type="button" class="sz-dev-try">Try It <span aria-hidden="true">&rarr;</span></button></div></div><div class="sz-dev-response" aria-live="polite"><div class="sz-dev-resbar"><span class="sz-dev-status"><i aria-hidden="true"></i>200 OK <em>&bull;</em> application/json</span><span class="sz-dev-label">Response</span></div><pre class="sz-dev-json"><code><span class="ln">{</span><span class="ln">  <span class="jk">"status"</span>: <span class="s">"success"</span>,</span><span class="ln">  <span class="jk">"provider"</span>: <span class="s">"softzix"</span>,</span><span class="ln">  <span class="jk">"code"</span>: <span class="n">200</span>,</span><span class="ln">  <span class="jk">"message"</span>: <span class="s">"Recharge successful"</span>,</span><span class="ln">  <span class="jk">"data"</span>: {</span><span class="ln">    <span class="jk">"txn_id"</span>: <span class="s">"szx_rch_2d08e7"</span>,</span><span class="ln">    <span class="jk">"reference_id"</span>: <span class="s">"RCH-50112"</span>,</span><span class="ln">    <span class="jk">"operator_ref"</span>: <span class="s">"OPR889120"</span>,</span><span class="ln">    <span class="jk">"txn_status"</span>: <span class="s">"SUCCESS"</span></span><span class="ln">  }</span><span class="ln">}</span></code></pre></div></div>
 </div>
 <div class="speed-badge">
 <i class="fas fa-bolt"></i>
@@ -967,23 +967,20 @@
 </div>
 <!-- CONTENT -->
 <div class="col-lg-7 block-1">
-<div class="common-heading inner-heading text-l">
-<span class="section-tag">DEVELOPER-FIRST</span>
-<h2 class="mb20">Build Your Travel Platform in <span class="text-gradient">Hours, Not Weeks</span>
-</h2>
-<p> Softzix Flight API is built for developers by developers. With clean REST endpoints, structured
-                     JSON responses, and ready-to-use SDKs, you can integrate and launch your booking portal seamlessly
-                     in record time. </p>
-<ul class="app-points" style="line-height: 1.6;">
-<li><i class="fas fa-check-circle"></i> Lightning-fast JSON responses (&lt; 200ms)</li>
-<li><i class="fas fa-check-circle"></i> Enterprise-grade OAuth 2.0 security</li>
-<li><i class="fas fa-check-circle"></i> Sandbox &amp; staging environment for safe testing</li>
-<li><i class="fas fa-check-circle"></i> Comprehensive API docs &amp; code samples</li>
-</ul>
-</div>
-<div class="project-platform mt30">
-<a class="btn-main bg-btn" href="contact.html">Explore API Docs <i class="fas fa-code ml10"></i></a>
-</div>
+  <div class="common-heading inner-heading text-l">
+    <span class="section-tag">DEVELOPER-FIRST UTILITY APIs</span>
+    <h2 class="mb20">Build Reliable Utility Flows with the <span class="text-gradient">Softzix Recharge API</span></h2>
+    <p>The Softzix Recharge API offers clean REST endpoints and structured JSON responses that are easy to plug into your app or portal. Test requests in the sandbox, track request status through webhook notifications, and troubleshoot quickly with predictable error codes and hands-on engineering onboarding.</p>
+    <ul class="app-points">
+      <li><i class="fas fa-check-circle"></i> Clean REST endpoints with structured JSON responses</li>
+      <li><i class="fas fa-check-circle"></i> Sandbox credentials for end-to-end flow testing</li>
+      <li><i class="fas fa-check-circle"></i> Webhook notifications for request status updates</li>
+      <li><i class="fas fa-check-circle"></i> Predictable error codes with hands-on engineering onboarding</li>
+    </ul>
+  </div>
+  <div class="project-platform mt30">
+    <a class="btn-main bg-btn" href="contact.html">Talk to Our API Team <i class="fas fa-arrow-right ml10"></i></a>
+  </div>
 </div>
 </div>
 </div>
@@ -1159,6 +1156,6 @@ Get API Access
 <!--End Footer-->
 <!-- js placed at the end of the document so the pages load faster -->
 <!--common script file-->
-<script defer="" src="assets/js/softzix-modern.js?v=5"></script>
+<script defer="" src="assets/js/softzix-modern.js?v=6"></script>
 </body>
 </html>

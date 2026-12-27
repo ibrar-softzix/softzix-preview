@@ -243,6 +243,80 @@
     });
   }
 
+  /* v20: Softzix Developer API Console — language tabs, Copy, Try It */
+  function initDevConsole() {
+    var consoles = doc.querySelectorAll("[data-sz-console]");
+    if (!consoles.length) return;
+    function activePre(c) { return c.querySelector(".sz-dev-pre.is-active") || c.querySelector(".sz-dev-pre"); }
+    function codeText(pre) {
+      if (!pre) return "";
+      var lines = pre.querySelectorAll(".ln");
+      if (!lines.length) return pre.textContent;
+      return Array.prototype.map.call(lines, function (l) { return l.textContent; }).join("\n");
+    }
+    function fallbackCopy(text) {
+      var ta = doc.createElement("textarea");
+      ta.value = text; ta.setAttribute("readonly", "");
+      ta.style.position = "fixed"; ta.style.opacity = "0";
+      doc.body.appendChild(ta); ta.select();
+      try { doc.execCommand("copy"); } catch (e) {}
+      doc.body.removeChild(ta);
+    }
+    consoles.forEach(function (c) {
+      c.addEventListener("click", function (e) {
+        var tab = e.target.closest(".sz-dev-tab");
+        if (tab && c.contains(tab)) {
+          var lang = tab.getAttribute("data-lang");
+          c.querySelectorAll(".sz-dev-tab").forEach(function (t) {
+            var on = t === tab;
+            t.classList.toggle("is-active", on);
+            t.setAttribute("aria-selected", on ? "true" : "false");
+          });
+          c.querySelectorAll(".sz-dev-pre").forEach(function (p) {
+            p.classList.toggle("is-active", p.getAttribute("data-lang") === lang);
+          });
+          return;
+        }
+        var copy = e.target.closest(".sz-dev-copy");
+        if (copy && c.contains(copy)) {
+          var text = codeText(activePre(c));
+          var label = copy.querySelector("span");
+          var done = function () {
+            copy.classList.add("is-copied");
+            if (label) label.textContent = "Copied ✓";
+            clearTimeout(copy._t);
+            copy._t = setTimeout(function () { copy.classList.remove("is-copied"); if (label) label.textContent = "Copy"; }, 1600);
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+          } else { fallbackCopy(text); done(); }
+          return;
+        }
+        var tryBtn = e.target.closest(".sz-dev-try");
+        if (tryBtn && c.contains(tryBtn)) {
+          var res = c.querySelector(".sz-dev-response");
+          var status = c.querySelector(".sz-dev-status");
+          if (!res) return;
+          var original = status ? status.getAttribute("data-orig") || status.innerHTML : "";
+          if (status && !status.getAttribute("data-orig")) status.setAttribute("data-orig", original);
+          c.classList.add("is-loading");
+          tryBtn.classList.add("is-busy");
+          res.classList.remove("is-flash");
+          if (status) status.innerHTML = '<i aria-hidden="true"></i>Sending request…';
+          clearTimeout(c._t);
+          c._t = setTimeout(function () {
+            c.classList.remove("is-loading");
+            tryBtn.classList.remove("is-busy");
+            if (status) status.innerHTML = status.getAttribute("data-orig");
+            void res.offsetWidth;
+            res.classList.add("is-flash");
+            setTimeout(function () { res.classList.remove("is-flash"); }, 1400);
+          }, 520);
+        }
+      });
+    });
+  }
+
   /* Social icon glyphs: anchors that are empty get an accessible label (icons come from Font Awesome classes already present) */
   doc.addEventListener("DOMContentLoaded", function () {
     initDrawer();
@@ -253,5 +327,6 @@
     initActive();
     initAlt();
     initCustomCursor();
+    initDevConsole();
   });
 })();

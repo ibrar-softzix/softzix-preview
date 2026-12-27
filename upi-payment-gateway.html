@@ -33,7 +33,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/softzix-modern.css">
-<link rel="stylesheet" href="assets/css/softzix-glass.css?v=18">
+<link rel="stylesheet" href="assets/css/softzix-glass.css?v=20">
 </head>
 
 <body class="sz-min">
@@ -948,7 +948,7 @@
             <div class="col-lg-5">
                <div class="api-window-wrapper">
                   <div class="api-window image-block upset">
-                     <img src="img/build-with-us.png" alt="Developer-First API" class="img-fluid no-shadow" />
+                     <div class="sz-dev-console" data-sz-console><div class="sz-dev-chrome"><span class="sz-dev-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="sz-dev-host"><i class="fas fa-lock" aria-hidden="true"></i>api.softzix.com</span><span class="sz-dev-live"><i aria-hidden="true"></i>REST API</span></div><div class="sz-dev-endpoint"><span class="sz-dev-method">POST</span><code><span class="sz-dev-base">https://api.softzix.com</span>/<wbr>v1/<wbr>upi/<wbr>payment-gateway</div><div class="sz-dev-tabs" role="tablist" aria-label="Code language"><button type="button" class="sz-dev-tab is-active" role="tab" data-lang="curl" aria-selected="true">cURL</button><button type="button" class="sz-dev-tab" role="tab" data-lang="node" aria-selected="false">Node.js</button><button type="button" class="sz-dev-tab" role="tab" data-lang="php" aria-selected="false">PHP</button><button type="button" class="sz-dev-tab" role="tab" data-lang="python" aria-selected="false">Python</button></div><div class="sz-dev-code"><div class="sz-dev-codebar"><span class="sz-dev-label">Request</span><button type="button" class="sz-dev-copy" aria-label="Copy code"><i class="far fa-copy" aria-hidden="true"></i><span>Copy</span></button></div><pre class="sz-dev-pre is-active" data-lang="curl" tabindex="0"><code><span class="ln"><span class="k">curl</span> <span class="f">--request</span> POST \</span><span class="ln">  <span class="f">--url</span> https://api.softzix.com/v1/upi/payment-gateway \</span><span class="ln">  <span class="f">--header</span> <span class="s">'Accept: application/json'</span> \</span><span class="ln">  <span class="f">--header</span> <span class="s">'Content-Type: application/json'</span> \</span><span class="ln">  <span class="f">--header</span> <span class="s">'Authorization: Bearer szx_live_••••••••••••'</span> \</span><span class="ln">  <span class="f">--data</span> '{</span><span class="ln">    <span class="s">"order_id"</span>: <span class="s">"ORD-80421"</span>,</span><span class="ln">    <span class="s">"amount"</span>: <span class="n">1499</span>,</span><span class="ln">    <span class="s">"currency"</span>: <span class="s">"INR"</span>,</span><span class="ln">    <span class="s">"customer_vpa"</span>: <span class="s">"rahul@upi"</span></span><span class="ln">  }'</span></code></pre><pre class="sz-dev-pre" data-lang="node" tabindex="0"><code><span class="ln"><span class="k">const</span> response = <span class="k">await</span> fetch(<span class="s">"https://<span class="u">api.softzix.com</span>/v1/upi/payment-gateway"</span>, {</span><span class="ln">  method: <span class="s">"POST"</span>,</span><span class="ln">  headers: {</span><span class="ln">    <span class="s">"Accept"</span>: <span class="s">"application/json"</span>,</span><span class="ln">    <span class="s">"Content-Type"</span>: <span class="s">"application/json"</span>,</span><span class="ln">    <span class="s">"Authorization"</span>: <span class="s">"Bearer szx_live_••••••••••••"</span></span><span class="ln">  },</span><span class="ln">  body: JSON.stringify({</span><span class="ln">    <span class="s">"order_id"</span>: <span class="s">"ORD-80421"</span>,</span><span class="ln">    <span class="s">"amount"</span>: <span class="n">1499</span>,</span><span class="ln">    <span class="s">"currency"</span>: <span class="s">"INR"</span>,</span><span class="ln">    <span class="s">"customer_vpa"</span>: <span class="s">"rahul@upi"</span></span><span class="ln">  })</span><span class="ln">});</span><span class="ln"> </span><span class="ln"><span class="k">const</span> data = <span class="k">await</span> response.json();</span></code></pre><pre class="sz-dev-pre" data-lang="php" tabindex="0"><code><span class="ln"><span class="k">$ch</span> = curl_init(<span class="s">"https://<span class="u">api.softzix.com</span>/v1/upi/payment-gateway"</span>);</span><span class="ln">curl_setopt_array(<span class="k">$ch</span>, [</span><span class="ln">  <span class="f">CURLOPT_POST</span> =&gt; <span class="k">true</span>,</span><span class="ln">  <span class="f">CURLOPT_RETURNTRANSFER</span> =&gt; <span class="k">true</span>,</span><span class="ln">  <span class="f">CURLOPT_HTTPHEADER</span> =&gt; [</span><span class="ln">    <span class="s">"Accept: application/json"</span>,</span><span class="ln">    <span class="s">"Content-Type: application/json"</span>,</span><span class="ln">    <span class="s">"Authorization: Bearer szx_live_••••••••••••"</span></span><span class="ln">  ],</span><span class="ln">  <span class="f">CURLOPT_POSTFIELDS</span> =&gt; json_encode([</span><span class="ln">    <span class="s">"order_id"</span> =&gt; <span class="s">"ORD-80421"</span>,</span><span class="ln">    <span class="s">"amount"</span> =&gt; <span class="n">1499</span>,</span><span class="ln">    <span class="s">"currency"</span> =&gt; <span class="s">"INR"</span>,</span><span class="ln">    <span class="s">"customer_vpa"</span> =&gt; <span class="s">"rahul@upi"</span></span><span class="ln">  ])</span><span class="ln">]);</span><span class="ln"> </span><span class="ln"><span class="k">$response</span> = curl_exec(<span class="k">$ch</span>);</span></code></pre><pre class="sz-dev-pre" data-lang="python" tabindex="0"><code><span class="ln"><span class="k">import</span> requests</span><span class="ln"> </span><span class="ln">response = requests.post(</span><span class="ln">    <span class="s">"https://<span class="u">api.softzix.com</span>/v1/upi/payment-gateway"</span>,</span><span class="ln">    headers={</span><span class="ln">        <span class="s">"Accept"</span>: <span class="s">"application/json"</span>,</span><span class="ln">        <span class="s">"Content-Type"</span>: <span class="s">"application/json"</span>,</span><span class="ln">        <span class="s">"Authorization"</span>: <span class="s">"Bearer szx_live_••••••••••••"</span></span><span class="ln">    },</span><span class="ln">    json={</span><span class="ln">        <span class="s">"order_id"</span>: <span class="s">"ORD-80421"</span>,</span><span class="ln">        <span class="s">"amount"</span>: <span class="n">1499</span>,</span><span class="ln">        <span class="s">"currency"</span>: <span class="s">"INR"</span>,</span><span class="ln">        <span class="s">"customer_vpa"</span>: <span class="s">"rahul@upi"</span></span><span class="ln">    }</span><span class="ln">)</span><span class="ln"> </span><span class="ln"><span class="k">print</span>(response.json())</span></code></pre><div class="sz-dev-actions"><span class="sz-dev-hint">Softzix.com Developer Console</span><button type="button" class="sz-dev-try">Try It <span aria-hidden="true">&rarr;</span></button></div></div><div class="sz-dev-response" aria-live="polite"><div class="sz-dev-resbar"><span class="sz-dev-status"><i aria-hidden="true"></i>200 OK <em>&bull;</em> application/json</span><span class="sz-dev-label">Response</span></div><pre class="sz-dev-json"><code><span class="ln">{</span><span class="ln">  <span class="jk">"status"</span>: <span class="s">"success"</span>,</span><span class="ln">  <span class="jk">"provider"</span>: <span class="s">"softzix"</span>,</span><span class="ln">  <span class="jk">"code"</span>: <span class="n">200</span>,</span><span class="ln">  <span class="jk">"message"</span>: <span class="s">"Payment collected"</span>,</span><span class="ln">  <span class="jk">"data"</span>: {</span><span class="ln">    <span class="jk">"payment_id"</span>: <span class="s">"szx_upg_3b58d9"</span>,</span><span class="ln">    <span class="jk">"order_id"</span>: <span class="s">"ORD-80421"</span>,</span><span class="ln">    <span class="jk">"amount"</span>: <span class="n">1499</span>,</span><span class="ln">    <span class="jk">"payment_status"</span>: <span class="s">"SUCCESS"</span></span><span class="ln">  }</span><span class="ln">}</span></code></pre></div></div>
                   </div>
                   <div class="speed-badge">
                      <i class="fas fa-bolt"></i>
@@ -959,28 +959,22 @@
 
             <!-- CONTENT -->
             <div class="col-lg-7 block-1">
-               <div class="common-heading inner-heading text-l">
-                  <span class="section-tag">DEVELOPER-FIRST</span>
-                  <h2 class="mb20">Build Your Travel Platform in <span class="text-gradient">Hours, Not Weeks</span>
-                  </h2>
-                  <p> Softzix Flight API is built for developers by developers. With clean REST endpoints, structured
-                     JSON responses, and ready-to-use SDKs, you can integrate and launch your booking portal seamlessly
-                     in record time. </p>
-
-                  <ul class="app-points" style="line-height: 1.6;">
-                     <li><i class="fas fa-check-circle"></i> Lightning-fast JSON responses (< 200ms)</li>
-                     <li><i class="fas fa-check-circle"></i> Enterprise-grade OAuth 2.0 security</li>
-                     <li><i class="fas fa-check-circle"></i> Sandbox & staging environment for safe testing</li>
-                     <li><i class="fas fa-check-circle"></i> Comprehensive API docs & code samples</li>
-                  </ul>
-
-               </div>
-
-               <div class="project-platform mt30">
-                  <a href="#" class="btn-main bg-btn">Explore API Docs <i class="fas fa-code ml10"></i></a>
-               </div>
+              <div class="common-heading inner-heading text-l">
+                <span class="section-tag">DEVELOPER-FIRST PAYMENT APIs</span>
+                <h2 class="mb20">Accept Payments Seamlessly with the <span class="text-gradient">Softzix UPI Payment Gateway</span></h2>
+                <p>The Softzix UPI Payment Gateway helps you collect payments through clean REST endpoints and consistent JSON responses. Test payment flows in the sandbox, confirm payment status through webhook notifications, and resolve failures faster with predictable error codes and dedicated engineering onboarding.</p>
+                <ul class="app-points">
+                  <li><i class="fas fa-check-circle"></i> Clean REST endpoints with consistent JSON responses</li>
+                  <li><i class="fas fa-check-circle"></i> Sandbox credentials to test payment flows</li>
+                  <li><i class="fas fa-check-circle"></i> Webhook notifications for payment status updates</li>
+                  <li><i class="fas fa-check-circle"></i> Predictable error codes with dedicated engineering onboarding</li>
+                </ul>
+              </div>
+              <div class="project-platform mt30">
+                <a class="btn-main bg-btn" href="contact.html">Request API Access <i class="fas fa-arrow-right ml10"></i></a>
+              </div>
             </div>
-         </div>
+</div>
       </div>
    </section>
    <!--End Case Study About-->
@@ -1184,7 +1178,7 @@
 
    <!-- js placed at the end of the document so the pages load faster -->
 <!--common script file-->
-<script src="assets/js/softzix-modern.js?v=5" defer></script>
+<script src="assets/js/softzix-modern.js?v=6" defer></script>
 </body>
 
 </html>
