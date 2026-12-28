@@ -5872,3 +5872,47 @@ a.sz-srv-cta-phone svg{width:18px;height:18px}
   .sz-srv-cta-actions a{width:100%;justify-content:center}
   .sz-srv-sec{padding:52px 0}
 }
+
+/* ---------- Solutions pages (v25) ---------- */
+.sz-sol-page .sz-srv-live{white-space:nowrap;flex:none}
+.sz-sol-page .sz-srv-float-a{top:-24px;right:-10px}
+.sz-sol-vrow{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:13px;background:rgba(255,255,255,.82);border:1px solid rgba(15,23,42,.06)}
+.sz-sol-vrow-txt{display:flex;flex-direction:column;min-width:0}
+.sz-sol-vrow-txt strong{font-family:var(--font-display,inherit);font-size:13.2px;font-weight:700;color:#0b1230;line-height:1.25}
+.sz-sol-vrow-txt span{font-size:11.8px;color:#64748b;font-weight:500;line-height:1.3;margin-top:2px}
+.sz-sol-vrow-st{margin-left:auto;flex:none;padding:4px 9px;border-radius:999px;font-size:11px;font-weight:700;color:#047857;background:rgba(16,185,129,.13);border:1px solid rgba(16,185,129,.22)}
+
+/* Multi-Role Portals / Panels */
+.sz-sol-roles{background:linear-gradient(180deg,#ffffff 0%,#f7f9ff 50%,#ffffff 100%)}
+.sz-sol-roles-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.sz-sol-role{position:relative;padding:28px 26px 26px;border-radius:26px;background:linear-gradient(160deg,rgba(255,255,255,.92),rgba(245,247,255,.78));-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.95);box-shadow:0 1px 0 #fff inset,0 0 0 1px rgba(15,23,42,.05),0 22px 44px -32px rgba(15,23,80,.38);transition:transform .24s ease,box-shadow .24s ease,border-color .24s ease;overflow:hidden}
+.sz-sol-role::after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(var(--t),.11),transparent 70%);pointer-events:none}
+.sz-sol-role:hover{transform:translateY(-4px);border-color:rgba(var(--t),.26);box-shadow:0 28px 52px -30px rgba(var(--t),.42)}
+.sz-sol-role-head{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.sz-sol-role-ic{flex:none;width:48px;height:48px;border-radius:15px;display:inline-flex;align-items:center;justify-content:center;color:rgb(var(--t));background:linear-gradient(145deg,rgba(var(--t),.16),rgba(var(--t2),.10));border:1px solid rgba(var(--t),.16)}
+.sz-sol-role-ic svg{width:24px;height:24px}
+.sz-sol-role-meta{display:flex;flex-direction:column;min-width:0}
+.sz-sol-role-badge{display:inline-flex;width:max-content;padding:3px 10px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:rgb(var(--t));background:rgba(var(--t),.10);margin-bottom:4px}
+.sz-sol-role h3{margin:0;font-size:19px;font-weight:800;line-height:1.25;color:#0b1230}
+.sz-sol-role-desc{margin:0 0 16px;font-size:14.8px;line-height:1.65;color:#475569}
+.sz-sol-role-list{list-style:none;margin:0;padding:14px 0 0;border-top:1px solid rgba(15,23,42,.06);display:grid;gap:9px}
+.sz-sol-role-list li{display:flex;align-items:flex-start;gap:9px;font-size:14px;line-height:1.5;color:#1e293b;font-weight:500}
+.sz-sol-role-chk{flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:rgb(var(--t));background:rgba(var(--t),.12)}
+.sz-sol-role-chk svg{width:11px;height:11px;stroke-width:2.7}
+
+/* Related Solutions Strip */
+.sz-sol-rel-pills{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+a.sz-sol-rel-pill{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:999px;text-decoration:none!important;font-family:var(--font-display,inherit);font-size:14.2px;font-weight:700;color:#0b1230!important;background:linear-gradient(150deg,rgba(255,255,255,.92),rgba(244,246,255,.82));-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(15,23,42,.08);box-shadow:0 1px 0 #fff inset,0 12px 24px -18px rgba(15,23,80,.35);transition:transform .2s ease,border-color .2s ease,color .2s ease,box-shadow .2s ease}
+a.sz-sol-rel-pill:hover{transform:translateY(-2px);border-color:rgba(0,0,254,.28);color:#0000fe!important;box-shadow:0 18px 30px -18px rgba(0,0,254,.38)}
+.sz-sol-rel-ic{width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:rgb(var(--t));background:rgba(var(--t),.12)}
+.sz-sol-rel-ic svg{width:15px;height:15px}
+.sz-sol-rel-arr{color:#94a3b8;transition:transform .2s ease,color .2s ease}
+a.sz-sol-rel-pill:hover .sz-sol-rel-arr{transform:translateX(3px);color:#0000fe}
+
+@media (max-width:991px){
+  .sz-sol-roles-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:600px){
+  .sz-sol-role{padding:22px 18px;border-radius:22px}
+  a.sz-sol-rel-pill{width:100%;justify-content:space-between;border-radius:16px}
+}
