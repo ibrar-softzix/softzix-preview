@@ -7241,3 +7241,22 @@ body.sz-moments-page .sz-mo-pol figcaption{white-space:nowrap;overflow:hidden;te
   body.sz-moments-page .sz-mo-eyebrow{letter-spacing:.08em;font-size:11px;padding:8px 13px;gap:8px}
 }
 body.sz-moments-page .sz-mo-pol{padding:10px}
+
+
+/* ===== v28: stats sync - old 2x2 / 4-up stats replaced by index 3-card stats ===== */
+body.sz-about-page .sz-about-stats.sz-stats-stack{
+  display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:18px!important;align-content:stretch;
+}
+body.sz-about-page .sz-about-stats.sz-stats-stack .sz-stat-item{
+  justify-content:flex-start;padding:28px 32px;border-radius:26px;gap:22px;min-height:0;
+}
+body.sz-about-page .sz-about-stats.sz-stats-stack .sz-stat-ico{width:60px;height:60px;border-radius:18px}
+body.sz-about-page .sz-about-stats.sz-stats-stack .sz-stat-ico svg{width:26px;height:26px}
+body.sz-about-page .sz-about-stats.sz-stats-stack .sz-stat-num{font-size:44px}
+body.sz-about-page .sz-about-stats.sz-stats-stack .sz-stat-lbl{font-size:15px!important}
+@media (max-width:640px){
+  body.sz-about-page .sz-about-stats.sz-stats-stack{gap:14px!important}
+  body.sz-about-page .sz-about-stats.sz-stats-stack .sz-stat-item{padding:22px 22px;border-radius:22px;gap:18px}
+  body.sz-about-page .sz-about-stats.sz-stats-stack .sz-stat-ico{width:52px;height:52px;border-radius:16px}
+  body.sz-about-page .sz-about-stats.sz-stats-stack .sz-stat-num{font-size:36px}
+}
