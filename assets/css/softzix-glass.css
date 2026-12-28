@@ -7240,3 +7240,4 @@ body.sz-moments-page .sz-mo-pol figcaption{white-space:nowrap;overflow:hidden;te
 @media (max-width:480px){
   body.sz-moments-page .sz-mo-eyebrow{letter-spacing:.08em;font-size:11px;padding:8px 13px;gap:8px}
 }
+body.sz-moments-page .sz-mo-pol{padding:10px}
